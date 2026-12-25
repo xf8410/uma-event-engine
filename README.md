@@ -25,6 +25,7 @@ python3 engine/query.py 东海帝王
 python3 engine/query.py 1003
 python3 engine/query.py --skill ライトニングステップ
 python3 engine/query.py --event 大食い
+python3 engine/query.py --hidden 东海帝王   # 隐藏事件（社区候选）
 python3 engine/query.py --watch 东海帝王   # 热加载：库文件一更新自动重查
 ```
 

@@ -59,6 +59,13 @@ class Engine:
                 "JOIN support_cards c ON c.support_card_id=h.support_card_id WHERE h.gain LIKE ?",
                 (f"%{q}%",))],
         }
+    def hidden(self, q=""):
+        db = self.db()
+        return [dict(r) for r in db.execute(
+            "SELECT c.name_zh,c.name_jp,h.event_jp,h.condition_zh,h.rewards_zh,h.confidence "
+            "FROM hidden_events h JOIN characters c ON c.chara_id=h.chara_id "
+            "WHERE c.name_zh LIKE ? OR c.name_jp LIKE ? OR h.event_jp LIKE ?",
+            (f"%{q}%", f"%{q}%", f"%{q}%"))]
     def event(self, q):
         db = self.db()
         return [dict(r) for r in db.execute(
@@ -85,6 +92,8 @@ if __name__ == "__main__":
             r = eng.skill(args[1])
             for x in r["uma"]: print("马娘", x)
             for x in r["support_hint"]: print("支援启发", x)
+        elif args and args[0] == "--hidden":
+            for x in eng.hidden(args[1] if len(args)>1 else ""): print(x)
         elif args and args[0] == "--event":
             for x in eng.event(args[1]): print(x)
         else:

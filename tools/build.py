@@ -197,6 +197,6 @@ for cid, c in sorted(chars.items()):
     (ROOT / "docs/data" / f"{cid}.json").write_text(json.dumps(shard, ensure_ascii=False))
     index.append(dict(id=cid, jp=c["name_jp"], zh=c["name_zh"], uma=len(c["uma_cards"]),
                       sup=len(c["support_cards"]),
-                      ev=len(c["events_shared"]) + len(c["events_card"]) + len(c["events_support"])))
+                      ev=len(c["events_shared"]) + len(c["events_card"]) + len(c["events_support"]), hidden=len(c["hidden"])))
 (ROOT / "docs/data/index.json").write_text(json.dumps(index, ensure_ascii=False))
 print(f"characters={len(chars)} system_events={len(system_events)} db={db_path.stat().st_size}")
