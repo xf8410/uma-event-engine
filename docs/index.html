@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>赛马娘事件引擎</title>
+<style>
+*{box-sizing:border-box}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#f6f7f9;color:#1c2430}
+header{background:#fff;border-bottom:1px solid #dde3ea;padding:18px 16px;position:sticky;top:0;z-index:5}
+h1{margin:0;font-size:24px}.sub{color:#5b6b7f;margin-top:6px;line-height:1.7;font-size:14px}
+main{max-width:980px;margin:0 auto;padding:16px}
+input{width:100%;padding:13px 14px;font-size:17px;border:1px solid #c9d3df;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+button.ch{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:12px;text-align:left;cursor:pointer;font-size:15px}
+button.ch b{display:block;font-size:16px}button.ch span{color:#5b6b7f;font-size:12px;line-height:1.6}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:14px;padding:18px;margin-top:16px;line-height:1.8}
+.card h2{margin:0 0 4px}.card h3{margin:20px 0 6px;border-top:1px solid #edf0f4;padding-top:14px}
+.tag{display:inline-block;background:#e8f0fe;color:#2456a6;border-radius:999px;padding:1px 9px;font-size:12px;margin-right:6px}
+.warn{background:#fff7e6;border:1px solid #f0d9a0;border-radius:10px;padding:10px 12px;font-size:14px}
+ul{margin:6px 0;padding-left:20px}li{margin:2px 0}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}
+#status{color:#5b6b7f;font-size:13px;margin-top:8px}
+</style></head><body>
+<header><h1>赛马娘事件引擎</h1>
+<div class="sub">一个角色一个目录：马娘原皮/换皮 + SSR/SR/R 支援卡放一起。先只加载角色索引，点谁才热加载谁的数据，不用一次下几万条。<br>
+口径：master 定版 / 社区候选 / 服务端未知。事件选项奖励服务端下发、待采集，没填的不编。</div></header>
+<main>
+<input id="q" placeholder="搜中文名 / 日文名 / 编号，如：东海帝王">
+<div id="status">正在加载索引…</div>
+<div class="grid" id="grid"></div>
+<div id="detail"></div>
+</main>
+<script>
+let INDEX=[], cache={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function boot(){
+  INDEX=await (await fetch('data/index.json')).json();
+  $('status').textContent=`共 ${INDEX.length} 个角色，点一个热加载详情`;
+  render(INDEX);
+}
+function render(list){
+  $('grid').innerHTML=list.map(c=>`<button class="ch" onclick="openChar(${c.id})">
+    <b>${esc(c.zh||c.jp)}</b>${esc(c.jp)}<br><span>马娘${c.uma} · 支援${c.sup} · 事件${c.ev}</span></button>`).join('');
+}
+$('q').addEventListener('input',e=>{
+  const q=e.target.value.trim();
+  render(q?INDEX.filter(c=>(c.zh+c.jp+c.id).includes(q)):INDEX);
+});
+async function openChar(id){
+  $('detail').innerHTML='<div class="card">热加载中…</div>';
+  if(!cache[id]) cache[id]=await (await fetch(`data/${id}.json`)).json();
+  const c=cache[id];
+  let h=`<div class="card"><h2>${esc(c.name_zh||c.name_jp)}（${esc(c.name_jp)}）</h2>
+  <span class="tag">chara_id=${c.chara_id}</span><span class="tag">马娘${c.uma_cards.length}张</span><span class="tag">支援${c.support_cards.length}张</span>`;
+  h+=`<h3>马娘卡：固有 + 初始/觉醒技能</h3>`;
+  for(const card of c.uma_cards){
+    h+=`<details open><summary>${esc(card.name)}（★${card.rarity}）</summary><ul>`+
+      card.skills.map(s=>`<li>${esc(s[0])}：<b>${esc(s[1])}</b> ${esc(s[2])}</li>`).join('')+`</ul></details>`;
+  }
+  h+=`<h3>支援卡：额外启发给什么技能/属性</h3>
+  <div class="warn">下面是启发池（master 定版）。卡面固有效果、连续事件金技能在事件奖励里，服务端下发待采集。</div>`;
+  for(const s of c.support_cards){
+    h+=`<details><summary>[${esc(s.rarity)}] ${esc(s.name)}（${esc(s.command)}）</summary><ul>`+
+      (s.hints.length?s.hints.map(x=>`<li>${esc(x[0])}：<b>${esc(x[1])}</b> ${esc(x[2])}</li>`).join(''):'<li>无启发池（友人/团队卡）</li>')+
+      `</ul></details>`;
+  }
+  const ev=c.events;
+  h+=`<h3>事件：共享${ev.events_shared.length} / 衣装独占${ev.events_card.length} / 支援${ev.events_support.length}</h3>
+  <div class="warn">事件名与归属 master 定版；选项给什么属性/体力/Pt/技能提示，服务端下发待采集。</div>`;
+  for(const [label,key] of [['角色共享（换皮不变）','events_shared'],['衣装独占','events_card'],['支援卡/支援角色','events_support']]){
+    if(ev[key].length) h+=`<details><summary>${label}（${ev[key].length}）</summary><ul>`+
+      ev[key].map(e=>`<li>${esc(e.title)} <span style="color:#8a97a8">story_id=${e.story_id}</span></li>`).join('')+`</ul></details>`;
+  }
+  if(c.targets.length){
+    h+=`<h3>目标比赛</h3><div class="warn">目标达成不直接给技能提示（master 定版）；育成内属性/技能Pt服务端未知。</div><ul>`+
+      c.targets.map(t=>`<li>turn${t.turn} ${esc(t.race)}：${esc(t.cond)}，夺冠粉丝${t.fan??''}</li>`).join('')+`</ul>`;
+  }
+  if(c.hidden.length){
+    h+=`<h3>隐藏事件（社区候选，未定版）</h3><ul>`+
+      c.hidden.map(x=>`<li><b>${esc(x.event)}</b>：${esc(x.cond)} → ${esc(x.rewards)}</li>`).join('')+`</ul>`;
+  }
+  if(c.rivals.length){
+    h+=`<h3>强敌/宿敌</h3><div class="warn">宿敌表无奖励列；打赢额外Pt/技能折扣服务端未知，不编。</div><ul>`+
+      c.rivals.map(r=>`<li>${esc(r.name)} ×${r.count}</li>`).join('')+`</ul>`;
+  }
+  $('detail').innerHTML=h+'</div>';
+  $('detail').scrollIntoView({behavior:'smooth'});
+}
+boot();
+</script></body></html>
