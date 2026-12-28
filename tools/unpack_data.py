@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TARGETS = {
-    "data/event_engine.sqlite": "2f480895ac1cdb8786c30b6b8642a7f63714a8f8be4813da898b758cb1f2b777",
+    "data/event_engine.sqlite": "ad4cf63f6659395b0431357089e8290d6dc96b56980125c20602bd9a4fb820ac",
     "data/story-cdn-20261228/story-choices.jsonl": "e974c0f86446004d75a1ba2b600556e53892b91b4224d81e4f7326ddc1f47f0b",
 }
 
