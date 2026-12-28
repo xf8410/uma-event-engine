@@ -5,7 +5,7 @@
   "source": "GameWith日服",
   "source_url": "https://gamewith.jp/uma-musume/article/show/597097",
   "fetched_at": "2026-12-28",
-  "note": "新卡2026-12-28实装，本地master未收录support_card_id/story_id未知不猜，候选未定版",
+  "note": "新卡2026-12-28实装，support_card_id=30330（GameTora公开数据）；story_id按83+card_id规律推定830330001-003待CDN定版，候选未定版",
   "events": [
     {
       "title_jp": "好きだから、届けたくて",
@@ -103,5 +103,6 @@
       "rewards_jp": "賢さ+20 絆ゲージ+5",
       "rewards_zh": "智力+20 羁绊+5"
     }
-  ]
+  ],
+  "support_card_id": 30330
 }
