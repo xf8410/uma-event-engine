@@ -1,0 +1,668 @@
+{
+  "note": "4卡均查到日服Wikiru/GameWith育成イベント表，无查不到的卡。story_id按title_jp在event_engine.sqlite events表只读匹配，20个事件标题全部命中；chara_id查support_cards。冲突并列保留confidence=conflict：30319连续2选项用字驚々しい(Wikiru)/荒々しい(GameWith)；30318随机干劲+2(Wikiru)/+1(Game8)；30317连续1羁绊+10(GameWith)/+5(Game8)。小技能kind=small为ノーマル(白)，kind=gold为レア(金)，依据Wikiru/Game8技能稀有度标注。",
+  "cards": [
+    {
+      "card_id": 30319,
+      "card_jp": "[晩餐]ナリタブライアン",
+      "chara_id": 1016,
+      "events": [
+        {
+          "story_id": 801016001,
+          "title_jp": "生徒会役員！",
+          "choice_index": 0,
+          "choice_jp": "手伝おうか？",
+          "branch": "ランダム",
+          "rewards_jp": "やる気+1 スピード+5 絆+5",
+          "rewards_zh": "干劲+1 速度+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801016001,
+          "title_jp": "生徒会役員！",
+          "choice_index": 1,
+          "choice_jp": "体力が付きそうだ",
+          "branch": "ランダム",
+          "rewards_jp": "体力の最大値+4 絆+5",
+          "rewards_zh": "体力上限+4 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801016002,
+          "title_jp": "孤狼",
+          "choice_index": 0,
+          "choice_jp": "無理しないようにな",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+3 スタミナ+3 パワー+3 絆+5",
+          "rewards_zh": "速度+3 耐力+3 力量+3 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801016002,
+          "title_jp": "孤狼",
+          "choice_index": 1,
+          "choice_jp": "1人で走りたかったんだな",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『一匹狼』Lv+1",
+          "rewards_zh": "羁绊+5 『独狼』提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "一匹狼",
+              "name_zh": "独狼",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830319001,
+          "title_jp": "生徒会副会長の報告書",
+          "choice_index": 0,
+          "choice_jp": "……俺が報告書を書く手伝いをしようか？",
+          "branch": "連続1",
+          "rewards_jp": "体力+10 やる気+1 スピード+5 賢さ+5 絆+10",
+          "rewards_zh": "体力+10 干劲+1 速度+5 智力+5 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830319001,
+          "title_jp": "生徒会副会長の報告書",
+          "choice_index": 1,
+          "choice_jp": "生徒会も意外と融通が利く組織なんだな",
+          "branch": "連続1",
+          "rewards_jp": "体力+5 スキルPt+20 絆+10",
+          "rewards_zh": "体力+5 技能Pt+20 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830319002,
+          "title_jp": "生徒会副会長の根源",
+          "choice_index": 0,
+          "choice_jp": "君の目を通したルドルフは相当驚々しいな",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 スピード+5 賢さ+5 絆+5 『憂いなし』のヒントLv+1",
+          "rewards_zh": "干劲+1 速度+5 智力+5 羁绊+5 『无忧无虑』提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "憂いなし",
+              "name_zh": "无忧无虑",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830319002,
+          "title_jp": "生徒会副会長の根源",
+          "choice_index": 0,
+          "choice_jp": "君の目を通したルドルフは相当荒々しいな",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 スピード+5 賢さ+5 『憂いなし』のヒントLv+1 ナリタブライアンの絆ゲージ+5",
+          "rewards_zh": "干劲+1 速度+5 智力+5 『无忧无虑』提示Lv+1 羁绊+5（选项用字与Wikiru的驚々しい冲突，并列保留）",
+          "hint_skills": [
+            {
+              "name_jp": "憂いなし",
+              "name_zh": "无忧无虑",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/578819",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830319002,
+          "title_jp": "生徒会副会長の根源",
+          "choice_index": 1,
+          "choice_jp": "……その勝負の日は楽しみだな",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 スキルPt+25 絆+5",
+          "rewards_zh": "干劲+1 技能Pt+25 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830319003,
+          "title_jp": "生徒会副会長の“未来”",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "スピード+10 賢さ+15 絆+5 『アンストッパブル』のヒントLv+1 『ぶっちぎり！』のヒントLv+2",
+          "rewards_zh": "速度+10 智力+15 羁绊+5 『势不可挡』提示Lv+1 『一骑绝尘！』提示Lv+2",
+          "hint_skills": [
+            {
+              "name_jp": "アンストッパブル",
+              "name_zh": "势不可挡",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "ぶっちぎり！",
+              "name_zh": "一骑绝尘！",
+              "hint_lv": 2,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E6%99%A9%E9%A4%90%EF%BC%BD%E3%83%8A%E3%83%AA%E3%82%BF%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30318,
+      "card_jp": "[めぐるぐるぐるトレセン日和]ライスシャワー",
+      "chara_id": 1030,
+      "events": [
+        {
+          "story_id": 801030001,
+          "title_jp": "お花屋さんでの1ページ",
+          "choice_index": 0,
+          "choice_jp": "水やり手伝おうか？",
+          "branch": "ランダム",
+          "rewards_jp": "やる気+2 絆+5",
+          "rewards_zh": "干劲+2 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801030001,
+          "title_jp": "お花屋さんでの1ページ",
+          "choice_index": 0,
+          "choice_jp": "水やり手伝おうか？",
+          "branch": "ランダム",
+          "rewards_jp": "やる気+1 絆+5",
+          "rewards_zh": "干劲+1 羁绊+5（与Wikiru/GameWith的干劲+2冲突，并列保留）",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ゲームエイト（Game8）日服",
+          "source_url": "https://game8.jp/umamusume/818871",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 801030001,
+          "title_jp": "お花屋さんでの1ページ",
+          "choice_index": 1,
+          "choice_jp": "花の品出しをしてこようか？",
+          "branch": "ランダム",
+          "rewards_jp": "スタミナ+10 絆+5",
+          "rewards_zh": "耐力+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801030002,
+          "title_jp": "曇りの日の1ページ",
+          "choice_index": 0,
+          "choice_jp": "体育館を借りて走ろう！",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+5 根性+5 絆+5",
+          "rewards_zh": "速度+5 根性+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801030002,
+          "title_jp": "曇りの日の1ページ",
+          "choice_index": 1,
+          "choice_jp": "てるてる坊主を作ろう！",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『良バ場○』のヒントLv+1",
+          "rewards_zh": "羁绊+5 『良场地○』提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "良バ場○",
+              "name_zh": "良场地○",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830318001,
+          "title_jp": "見上げた空は眩しくて",
+          "choice_index": 0,
+          "choice_jp": "そうなんだ、応援しているよ！",
+          "branch": "連続1",
+          "rewards_jp": "やる気+1 根性+10 絆+5",
+          "rewards_zh": "干劲+1 根性+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830318001,
+          "title_jp": "見上げた空は眩しくて",
+          "choice_index": 1,
+          "choice_jp": "いつかそれを見てみたいな",
+          "branch": "連続1",
+          "rewards_jp": "体力+10 根性+5 絆+5",
+          "rewards_zh": "体力+10 根性+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830318002,
+          "title_jp": "手にした花は煌めいて",
+          "choice_index": 0,
+          "choice_jp": "汚れてるけど大丈夫？",
+          "branch": "連続2",
+          "rewards_jp": "根性+15 絆+5",
+          "rewards_zh": "根性+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830318002,
+          "title_jp": "手にした花は煌めいて",
+          "choice_index": 1,
+          "choice_jp": "なんだか、やりきったって顔してるね",
+          "branch": "連続2",
+          "rewards_jp": "スキルPt+15 絆+5",
+          "rewards_zh": "技能Pt+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830318003,
+          "title_jp": "届けた幸せは、甘く花開いて",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "根性+15 絆+5 『勇迅円刃』のヒントLv+1",
+          "rewards_zh": "根性+15 羁绊+5 『勇迅圆刃』提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "勇迅円刃",
+              "name_zh": "勇迅圆刃",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%81%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%81%90%E3%82%8B%E3%83%88%E3%83%AC%E3%82%BB%E3%83%B3%E6%97%A5%E5%92%8C%EF%BC%BD%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30317,
+      "card_jp": "[行き先はあたたかな場所]マチカネタンホイザ",
+      "chara_id": 1062,
+      "events": [
+        {
+          "story_id": 801062001,
+          "title_jp": "これも普通の努力です！",
+          "choice_index": 0,
+          "choice_jp": "その機敏さは普通じゃないような",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+10 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "速度+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801062001,
+          "title_jp": "これも普通の努力です！",
+          "choice_index": 1,
+          "choice_jp": "普通とは言えないパワーだ",
+          "branch": "ランダム",
+          "rewards_jp": "パワー+10 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "力量+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801062002,
+          "title_jp": "これも普通のハプニング！？",
+          "choice_index": 0,
+          "choice_jp": "力強い走りだった！",
+          "branch": "ランダム",
+          "rewards_jp": "スタミナ+5 根性+10 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "耐力+5 根性+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801062002,
+          "title_jp": "これも普通のハプニング！？",
+          "choice_index": 1,
+          "choice_jp": "迷いのない走りだった！",
+          "branch": "ランダム",
+          "rewards_jp": "『逃げけん制』のヒントLv+1 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "『牵制逃马』提示Lv+1 羁绊+5",
+          "hint_skills": [
+            {
+              "name_jp": "逃げけん制",
+              "name_zh": "牵制逃马",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830317001,
+          "title_jp": "食は道楽、願いは笑顔",
+          "choice_index": 0,
+          "choice_jp": "本当に大丈夫か⋯⋯？",
+          "branch": "連続1",
+          "rewards_jp": "体力+15 やる気+1 スピード+10 マチカネタンホイザの絆ゲージ+10",
+          "rewards_zh": "体力+15 干劲+1 速度+10 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830317001,
+          "title_jp": "食は道楽、願いは笑顔",
+          "choice_index": 0,
+          "choice_jp": "本当に大丈夫か⋯⋯？",
+          "branch": "連続1",
+          "rewards_jp": "体力+15 やる気+1 スピード+10 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "体力+15 干劲+1 速度+10 羁绊+5（与GameWith的羁绊+10冲突，并列保留）",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ゲームエイト（Game8）日服",
+          "source_url": "https://game8.jp/umamusume/815144",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830317001,
+          "title_jp": "食は道楽、願いは笑顔",
+          "choice_index": 1,
+          "choice_jp": "なんだか美味しそうな匂いがする！",
+          "branch": "連続1",
+          "rewards_jp": "やる気+1 スキルPt+25 マチカネタンホイザの絆ゲージ+10",
+          "rewards_zh": "干劲+1 技能Pt+25 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830317001,
+          "title_jp": "食は道楽、願いは笑顔",
+          "choice_index": 1,
+          "choice_jp": "なんだか美味しそうな匂いがする！",
+          "branch": "連続1",
+          "rewards_jp": "やる気+1 スキルPt+25 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "干劲+1 技能Pt+25 羁绊+5（与GameWith的羁绊+10冲突，并列保留）",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ゲームエイト（Game8）日服",
+          "source_url": "https://game8.jp/umamusume/815144",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830317002,
+          "title_jp": "あの日、あの時、あのマチタン",
+          "choice_index": 0,
+          "choice_jp": "周りを引きつける才能があるんだな",
+          "branch": "連続2",
+          "rewards_jp": "スピード+15 スタミナ+10 スキルPt+10 『ここ一番』のヒントLv+1 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "速度+15 耐力+10 技能Pt+10 『关键时刻』提示Lv+1 羁绊+5",
+          "hint_skills": [
+            {
+              "name_jp": "ここ一番",
+              "name_zh": "关键时刻",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830317002,
+          "title_jp": "あの日、あの時、あのマチタン",
+          "choice_index": 1,
+          "choice_jp": "いい友人に恵まれているんだな",
+          "branch": "連続2",
+          "rewards_jp": "体力+10 スピード+10 スキルPt+30 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "体力+10 速度+10 技能Pt+30 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830317003,
+          "title_jp": "小さな成長譚",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "体力+10 やる気+1 スピード+10 パワー+10 『突撃魂』のヒントLv+1 『励声一番』のヒントLv+2 マチカネタンホイザの絆ゲージ+5",
+          "rewards_zh": "体力+10 干劲+1 速度+10 力量+10 『突击之魂』提示Lv+1 『励声一番』提示Lv+2 羁绊+5",
+          "hint_skills": [
+            {
+              "name_jp": "突撃魂",
+              "name_zh": "突击之魂",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "励声一番",
+              "name_zh": "励声一番",
+              "hint_lv": 2,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "GameWith日服",
+          "source_url": "https://gamewith.jp/uma-musume/article/show/575863",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30316,
+      "card_jp": "[世界一小さなビッグバン]サムソンビッグ",
+      "chara_id": 1101,
+      "events": [
+        {
+          "story_id": 801101001,
+          "title_jp": "いっぱい食べるぞ、ビッグさん！",
+          "choice_index": 0,
+          "choice_jp": "この調子で大きくなろう",
+          "branch": "ランダム",
+          "rewards_jp": "スタミナ+5 パワー+10 絆+5",
+          "rewards_zh": "耐力+5 力量+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801101001,
+          "title_jp": "いっぱい食べるぞ、ビッグさん！",
+          "choice_index": 1,
+          "choice_jp": "ブライアンも一緒だなんて……！",
+          "branch": "ランダム",
+          "rewards_jp": "体力+15 絆+5",
+          "rewards_zh": "体力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801101002,
+          "title_jp": "やっぱりビッグだ、ビッグさん！",
+          "choice_index": 0,
+          "choice_jp": "君にとっては挑戦が大事なんだね",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『素直な一歩』のヒントLv+1",
+          "rewards_zh": "羁绊+5 『坦率一步』提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "素直な一歩",
+              "name_zh": "坦率一步",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801101002,
+          "title_jp": "やっぱりビッグだ、ビッグさん！",
+          "choice_index": 1,
+          "choice_jp": "ビッグについて、もっと知りたいかも……",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+10 パワー+5 絆+5",
+          "rewards_zh": "速度+10 力量+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830316001,
+          "title_jp": "挑戦はいつだってビッグに！",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1",
+          "rewards_jp": "根性+15 絆+5",
+          "rewards_zh": "根性+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830316002,
+          "title_jp": "孤狼とビッグなウマ娘",
+          "choice_index": 0,
+          "choice_jp": "優しい……確かに、そうなのかも",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 スキルPt+10 絆+5",
+          "rewards_zh": "干劲+1 技能Pt+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830316002,
+          "title_jp": "孤狼とビッグなウマ娘",
+          "choice_index": 1,
+          "choice_jp": "優勝したら、彼女に感謝だな",
+          "branch": "連続2",
+          "rewards_jp": "根性+15 絆+5",
+          "rewards_zh": "根性+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830316003,
+          "title_jp": "ビッグなハート、ビッグなチャレンジ！",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "体力+5 根性+10 絆+5 『陣風円刃』のヒントLv+1",
+          "rewards_zh": "体力+5 根性+10 羁绊+5 『阵风圆刃』提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "陣風円刃",
+              "name_zh": "阵风圆刃",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "ウマ娘 プリティダービー 攻略 Wiki（Wikiru）日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%96%E7%95%8C%E4%B8%80%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%EF%BC%BD%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%B3%E3%83%93%E3%83%83%E3%82%B0",
+          "confidence": "candidate"
+        }
+      ]
+    }
+  ]
+}

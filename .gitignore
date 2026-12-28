@@ -1,0 +1,4 @@
+__pycache__/
+# 大文件仓库存 gzip 分片，解压产物不重复入仓（本地原件保留）
+data/event_engine.sqlite
+data/story-cdn-20261228/story-choices.jsonl

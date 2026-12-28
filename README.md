@@ -1,6 +1,6 @@
 # 赛马娘事件引擎（日服）
 
-介绍更新于2026-12-26。
+介绍更新于2026-12-28。
 
 ## 这是什么
 
@@ -16,40 +16,50 @@
   `docs/data/<chara_id>.json` 那一份分片，不一次下载几万条。
 - 搜索支持中文名、日文名、编号，如「东海帝王」。
 
-## 怎么查（引擎，SQLite 不用大 JSON）
+## 怎么查（AI 可调用，模拟器复用）
 
-几万条数据不用 JSON 全量加载，主库是 `data/event_engine.sqlite`（带索引）：
+```python
+from uma_event_engine import EventEngine
+eng = EventEngine()
+eng.character("东海帝王"); eng.event("また未来で。"); eng.rival("トランセンド")
+eng.hidden("东海帝王"); eng.skill("ライトニングステップ"); eng.manifest()
+```
 
 ```bash
-python3 engine/query.py 东海帝王
-python3 engine/query.py 1003
-python3 engine/query.py --skill ライトニングステップ
-python3 engine/query.py --event 大食い
-python3 engine/query.py --hidden 东海帝王   # 隐藏事件（社区候选）
-python3 engine/query.py --watch 东海帝王   # 热加载：库文件一更新自动重查
+python3 -m uma_event_engine --json event また未来で。
+python3 engine/query.py --event 大食い   # 旧入口兼容
+python3 engine/query.py --watch 东海帝王 # 热加载
 ```
+
+完整说明 `docs/API.md`，目录 `docs/DIRECTORY.md`，表行数/哈希 `data/manifest.json`，
+表结构 `data/schema.sql`。主库 `data/event_engine.sqlite`（仓库存 `.gz.partNN` 分片，首次调用自动解压；或跑 `python3 tools/unpack_data.py`）。
 
 ## 目录结构
 
 - `characters/<chara_id>/README.md`：一个角色一个目录。
   例：`characters/1003/` 是东海帝王，马娘 3 张衣装 + 支援卡 SSR/SR/R 同目录。
-- `data/event_engine.sqlite`：主库，表有 characters / uma_cards / uma_skills /
-  support_cards / support_hints / events / target_races / rivals / hidden_events。
+- `uma_event_engine/`：AI 可调用 Python 包；`data/event_engine.sqlite`：主库，表有
+  characters / uma_cards / uma_skills / support_cards / support_hints / events /
+  target_races / rivals / rival_full / rival_skills / hidden_events /
+  hidden_event_candidates / event_reward_candidates / event_hint_candidates /
+  story_cdn_events / story_choices。
 - `docs/`：网站与热加载分片。
 - `tools/build.py`：从本地 master 提取物重建全部产物（输入不入仓）。
 - `docs/GAPS.md`：缺口与证据口径，什么定版、什么候选、什么未知。
 
-## 现在有什么（2026-12-26 实数）
+## 现在有什么（2026-12-28 实数）
 
-- 角色 156 个目录；马娘卡 278 张（固有 + 初始3 + 觉醒解锁，含技能Pt）；
-  支援卡 572 张（SSR322/SR102/R148，额外启发池技能/属性）；
-  事件 20,857 条（共享/衣装独占/支援/系统，含 story_id）；
-  目标比赛 145 条路线；宿敌 7,370 条；隐藏事件 76 条（社区候选）。
+- 角色 156 个目录；马娘卡 278 张；支援卡 572 张（SSR322/SR102/R148）；
+  事件 20,857 条；目标比赛 1,716 行；强敌 7,370 行 + 强敌技能 37,409 行；
+  CDN story 16,916 条、选项 110,432 行；
+  日服 Wiki 奖励候选 5,155 行、小/金技能提示候选 66 行；
+  隐藏事件 76 条 + 候选 157 条（社区候选，未定版）。
 
 ## 还缺什么（不编）
 
-- 事件选项奖励（属性/体力/技能Pt/技能提示/金技能）：服务端下发，
-  master 里没有数值，待真机 event-reward 采集按 story_id 填。
+- 事件选项奖励：共通/隐藏/大胃王冲突已照日服 Wiki 抄入标候选（只日服不抄国服，
+  冲突并列不合并，见 REPORT-wiki-jp-rewards-20261228.md）；逐卡事件仍待逐卡抄/真机采集。
+  截图日志奖励不知选上选下时选项标不明，衣装事件按剧本分开记。
 - 支援卡卡面固有效果、连续事件选错中断：同上待采集/Wiki 候选对账。
 - 目标比赛育成内属性/Pt、打强敌额外 Pt 与技能折扣：服务端未知。
 - 隐藏事件现行全量约 160 条，现只有 76 条候选。
@@ -58,4 +68,12 @@ python3 engine/query.py --watch 东海帝王   # 热加载：库文件一更新�
 - utool/utools：之前看的是赛道几何抓取（140 赛道），不是事件数据，
   不能拿来填事件奖励。
 
-数据来源：日服 master 实物提取 + 社区 Wiki 候选。角色与技能版权归 Cygames，同人非商用研究。
+## CDN story 自提取（2026-12-28）
+
+自己从官方 CDN storytimeline 提取，不抄小黑板仓库：育成事件
+16,916 个 story_id 全覆盖，有选项事件 13,485 条、选项行 110,432、
+多选提示 29,422。工具 `tools/extract_story_cdn.mjs` +
+`tools/import_story_cdn.py`，报告 `data/story-cdn-20261228/REPORT.md`。
+标题/选项/分支定版；**奖励效果不在 story 里**，仍服务端下发待采集/Wiki 候选。
+
+数据来源：日服 master 实物提取 + CDN story 自提取 + 社区 Wiki 候选。角色与技能版权归 Cygames，同人非商用研究。

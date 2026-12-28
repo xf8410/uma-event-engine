@@ -59,6 +59,14 @@ class Engine:
                 "JOIN support_cards c ON c.support_card_id=h.support_card_id WHERE h.gain LIKE ?",
                 (f"%{q}%",))],
         }
+    def rival(self, q):
+        db = self.db()
+        return [dict(r) for r in db.execute(
+            "SELECT chara_jp,turn,race_jp,rival_jp,speed,stamina,pow,guts,wiz,"
+            "npc_skills,condition_type FROM rival_full "
+            "WHERE chara_id=? OR chara_jp LIKE ? OR rival_jp LIKE ? OR race_jp LIKE ? "
+            "ORDER BY chara_id,turn LIMIT 500",
+            (q if q.isdigit() else -1, f"%{q}%", f"%{q}%", f"%{q}%"))]
     def hidden(self, q=""):
         db = self.db()
         return [dict(r) for r in db.execute(
@@ -68,9 +76,38 @@ class Engine:
             (f"%{q}%", f"%{q}%", f"%{q}%"))]
     def event(self, q):
         db = self.db()
-        return [dict(r) for r in db.execute(
+        out = [dict(r) for r in db.execute(
             "SELECT story_id,chara_id,owner_type,title_jp,reward_status FROM events "
             "WHERE title_jp LIKE ? LIMIT 200", (f"%{q}%",))]
+        # CDN story 自提取选项（标题/选项/分支定版，效果不在 story 里）；旧库无此表时跳过
+        if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' "
+                      "AND name='story_choices'").fetchone():
+            for e in out:
+                e["story_choices"] = [dict(r) for r in db.execute(
+                    "SELECT prompt_index,speaker_jp,prompt_jp,choice_index,choice_jp,"
+                    "next_block,difference_type,difference_flag FROM story_choices "
+                    "WHERE story_id=? ORDER BY prompt_index,choice_index",
+                    (e["story_id"],))]
+        # 日服 Wiki 奖励候选（冲突并列不合并）；旧库无此表时跳过
+        if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' "
+                      "AND name='event_reward_candidates'").fetchone():
+            for e in out:
+                e["reward_candidates"] = [dict(r) for r in db.execute(
+                    "SELECT choice_index,choice_jp,branch,rewards_jp,rewards_zh,"
+                    "source_name,confidence,scenario_jp,scenario_zh,card_id,choice_known "
+                    "FROM event_reward_candidates "
+                    "WHERE story_id=? ORDER BY choice_index,source_name",
+                    (e["story_id"],))]
+        # 连续事件小技能/金技能提示（面板感叹号显示不全，日服Wiki补全）
+        if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' "
+                      "AND name='event_hint_candidates'").fetchone():
+            for e in out:
+                e["hint_candidates"] = [dict(r) for r in db.execute(
+                    "SELECT card_id,choice_index,branch,skill_jp,skill_zh,hint_lv,kind,"
+                    "source_name,confidence FROM event_hint_candidates "
+                    "WHERE story_id=? ORDER BY choice_index,kind,skill_jp",
+                    (e["story_id"],))]
+        return out
 
 def show_character(eng, q):
     for c in eng.character(q):
@@ -92,6 +129,8 @@ if __name__ == "__main__":
             r = eng.skill(args[1])
             for x in r["uma"]: print("马娘", x)
             for x in r["support_hint"]: print("支援启发", x)
+        elif args and args[0] == "--rival":
+            for x in eng.rival(args[1]): print(x)
         elif args and args[0] == "--hidden":
             for x in eng.hidden(args[1] if len(args)>1 else ""): print(x)
         elif args and args[0] == "--event":

@@ -1,0 +1,240 @@
+{
+  "name": "uma-event-engine",
+  "version": "2026-12-28",
+  "server": "JP",
+  "database": "data/event_engine.sqlite",
+  "database_sha256": "2f480895ac1cdb8786c30b6b8642a7f63714a8f8be4813da898b758cb1f2b777",
+  "database_bytes": 44851200,
+  "tables": {
+    "characters": {
+      "rows": 156,
+      "columns": [
+        "chara_id",
+        "name_jp",
+        "name_zh",
+        "uma_card_count",
+        "support_card_count",
+        "event_count"
+      ]
+    },
+    "event_hint_candidates": {
+      "rows": 66,
+      "columns": [
+        "story_id",
+        "card_id",
+        "chara_id",
+        "title_jp",
+        "choice_index",
+        "branch",
+        "skill_jp",
+        "skill_zh",
+        "hint_lv",
+        "kind",
+        "source_name",
+        "source_url",
+        "server",
+        "confidence",
+        "fetched_at"
+      ]
+    },
+    "event_reward_candidates": {
+      "rows": 5155,
+      "columns": [
+        "story_id",
+        "chara_id",
+        "title_jp",
+        "choice_index",
+        "choice_jp",
+        "branch",
+        "rewards_jp",
+        "rewards_zh",
+        "source_name",
+        "source_url",
+        "server",
+        "confidence",
+        "fetched_at",
+        "scenario_jp",
+        "scenario_zh",
+        "card_id",
+        "choice_known"
+      ]
+    },
+    "events": {
+      "rows": 20857,
+      "columns": [
+        "story_id",
+        "chara_id",
+        "owner_type",
+        "title_jp",
+        "reward_status"
+      ]
+    },
+    "hidden_event_candidates": {
+      "rows": 157,
+      "columns": [
+        "chara_id",
+        "chara_jp",
+        "title_jp",
+        "condition_jp",
+        "branch",
+        "rewards_jp",
+        "source_name",
+        "source_url",
+        "server",
+        "confidence",
+        "fetched_at"
+      ]
+    },
+    "hidden_events": {
+      "rows": 76,
+      "columns": [
+        "chara_id",
+        "event_jp",
+        "condition_zh",
+        "rewards_zh",
+        "confidence"
+      ]
+    },
+    "rival_full": {
+      "rows": 7370,
+      "columns": [
+        "rival_row_id",
+        "chara_id",
+        "chara_jp",
+        "turn",
+        "race_program_id",
+        "race_jp",
+        "month",
+        "half",
+        "rival_chara_id",
+        "rival_jp",
+        "npc_id",
+        "skill_set_id",
+        "speed",
+        "stamina",
+        "pow",
+        "guts",
+        "wiz",
+        "motivation_min",
+        "motivation_max",
+        "condition_type",
+        "rival_flag_id",
+        "frame_order",
+        "npc_skills",
+        "skill_count",
+        "mob_id"
+      ]
+    },
+    "rival_skills": {
+      "rows": 37409,
+      "columns": [
+        "rival_row_id",
+        "chara_id",
+        "turn",
+        "race_program_id",
+        "rival_chara_id",
+        "npc_id",
+        "skill_set_id",
+        "skill_id",
+        "skill_jp",
+        "skill_level",
+        "rarity",
+        "desc_jp"
+      ]
+    },
+    "rivals": {
+      "rows": 7370,
+      "columns": [
+        "chara_id",
+        "turn",
+        "rival_jp",
+        "npc_skills",
+        "reward_note"
+      ]
+    },
+    "story_cdn_events": {
+      "rows": 16916,
+      "columns": [
+        "story_id",
+        "title_jp",
+        "text_lines",
+        "prompt_count",
+        "bundle_name",
+        "source"
+      ]
+    },
+    "story_choices": {
+      "rows": 110432,
+      "columns": [
+        "story_id",
+        "prompt_index",
+        "speaker_jp",
+        "prompt_jp",
+        "choice_index",
+        "choice_jp",
+        "next_block",
+        "difference_type",
+        "difference_flag"
+      ]
+    },
+    "support_cards": {
+      "rows": 572,
+      "columns": [
+        "support_card_id",
+        "chara_id",
+        "name_jp",
+        "rarity",
+        "command_zh"
+      ]
+    },
+    "support_hints": {
+      "rows": 5294,
+      "columns": [
+        "support_card_id",
+        "slot",
+        "gain",
+        "value"
+      ]
+    },
+    "target_races": {
+      "rows": 1716,
+      "columns": [
+        "chara_id",
+        "turn",
+        "race_name_jp",
+        "condition_zh",
+        "fan_1st",
+        "reward_note"
+      ]
+    },
+    "uma_cards": {
+      "rows": 278,
+      "columns": [
+        "card_id",
+        "chara_id",
+        "card_name_jp",
+        "rarity"
+      ]
+    },
+    "uma_skills": {
+      "rows": 2222,
+      "columns": [
+        "card_id",
+        "kind",
+        "skill_name_jp",
+        "cost"
+      ]
+    }
+  },
+  "entrypoints": {
+    "python": "from uma_event_engine import EventEngine",
+    "cli": "python3 -m uma_event_engine --json event <title>",
+    "legacy_cli": "python3 engine/query.py --event <title>",
+    "web": "docs/index.html"
+  },
+  "evidence": {
+    "定版": "master/CDN story实物",
+    "候选": "日服Wiki奖励/隐藏/提示，冲突并列不合并",
+    "未知": "服务端下发奖励与概率不编"
+  }
+}

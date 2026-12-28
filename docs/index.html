@@ -65,10 +65,10 @@ async function openChar(id){
   }
   const ev=c.events;
   h+=`<h3>事件：共享${ev.events_shared.length} / 衣装独占${ev.events_card.length} / 支援${ev.events_support.length}</h3>
-  <div class="warn">事件名与归属 master 定版；选项给什么属性/体力/Pt/技能提示，服务端下发待采集。</div>`;
+  <div class="warn">事件名与归属 master 定版；共通/隐藏奖励已照日服 Wiki 抄入标候选（冲突并列），其余选项奖励服务端下发待采集。</div>`;
   for(const [label,key] of [['角色共享（换皮不变）','events_shared'],['衣装独占','events_card'],['支援卡/支援角色','events_support']]){
     if(ev[key].length) h+=`<details><summary>${label}（${ev[key].length}）</summary><ul>`+
-      ev[key].map(e=>`<li>${esc(e.title)} <span style="color:#8a97a8">story_id=${e.story_id}</span></li>`).join('')+`</ul></details>`;
+      ev[key].map(e=>`<li>${esc(e.title)} <span style="color:#8a97a8">story_id=${e.story_id}</span>${e.reward_candidates?`<ul>`+e.reward_candidates.map(r=>`<li>${r.choice_known===0?'选项不明（未显示选上/选下）':'选项'+(r.choice??'')} ${esc(r.choice_jp||'')}${r.scenario_zh?' 【剧本：'+esc(r.scenario_zh)+'】':''} ${esc(r.branch||'')}：${esc(r.rewards_zh||r.rewards_jp||'')} <span style="color:#8a97a8">[${esc(r.source)}·${r.confidence==='conflict'?'冲突并列':r.confidence==='observed_choice_unknown'?'截图实测·选项不明':'候选'}]</span></li>`).join('')+`</ul>`:''}</li>`).join('')+`</ul></details>`;
   }
   if(c.targets.length){
     h+=`<h3>目标比赛</h3><div class="warn">目标达成不直接给技能提示（master 定版）；育成内属性/技能Pt服务端未知。</div><ul>`+
@@ -81,6 +81,8 @@ async function openChar(id){
   if(c.rivals.length){
     h+=`<h3>强敌/宿敌</h3><div class="warn">宿敌表无奖励列；打赢额外Pt/技能折扣服务端未知，不编。</div><ul>`+
       c.rivals.map(r=>`<li>${esc(r.name)} ×${r.count}</li>`).join('')+`</ul>`;
+    if(c.rival_details&&c.rival_details.length) h+=`<details><summary>强敌明细：回合/比赛/面板/技能（${c.rival_details.length}）</summary><ul>`+
+      c.rival_details.map(r=>`<li>turn${r.turn} ${esc(r.race||'通用宿敌')} vs <b>${esc(r.rival)}</b>${r.panel?' 面板'+r.panel.join('/'):' 无面板'}${r.skills.length?' 技能：'+r.skills.map(esc).join('、'):''}</li>`).join('')+`</ul></details>`;
   }
   $('detail').innerHTML=h+'</div>';
   $('detail').scrollIntoView({behavior:'smooth'});
