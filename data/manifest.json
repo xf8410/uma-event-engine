@@ -1,10 +1,10 @@
 {
   "name": "uma-event-engine",
-  "version": "2026-12-28",
+  "version": "2026-12-29",
   "server": "JP",
   "database": "data/event_engine.sqlite",
-  "database_sha256": "ad4cf63f6659395b0431357089e8290d6dc96b56980125c20602bd9a4fb820ac",
-  "database_bytes": 44851200,
+  "database_sha256": "8b3fe2dbe5c078846fc006e68dee4eb0e7c7cc82f98700e9855e2d1f972ad23b",
+  "database_bytes": 159121408,
   "tables": {
     "characters": {
       "rows": 156,
@@ -95,6 +95,23 @@
         "confidence"
       ]
     },
+    "reward_alignment": {
+      "rows": 5219,
+      "columns": [
+        "candidate_rowid",
+        "story_id",
+        "status",
+        "block_index",
+        "clip_index",
+        "prompt_index",
+        "choice_index",
+        "choice_jp_aligned",
+        "prompt_speaker_jp",
+        "prompt_jp",
+        "title_match",
+        "detail"
+      ]
+    },
     "rival_full": {
       "rows": 7370,
       "columns": [
@@ -177,6 +194,39 @@
         "difference_flag"
       ]
     },
+    "story_line_choices": {
+      "rows": 110432,
+      "columns": [
+        "story_id",
+        "block_index",
+        "clip_index",
+        "prompt_index",
+        "choice_index",
+        "choice_jp",
+        "next_block",
+        "loop_exit_next_block",
+        "difference_type",
+        "difference_flag"
+      ]
+    },
+    "story_lines": {
+      "rows": 580696,
+      "columns": [
+        "story_id",
+        "block_index",
+        "clip_index",
+        "line_index",
+        "prompt_index",
+        "speaker_jp",
+        "text_jp",
+        "chara_id",
+        "text_type",
+        "next_block",
+        "difference_type",
+        "difference_flag",
+        "is_choice_prompt"
+      ]
+    },
     "support_cards": {
       "rows": 575,
       "columns": [
@@ -236,5 +286,44 @@
     "定版": "master/CDN story实物",
     "候选": "日服Wiki奖励/隐藏/提示，冲突并列不合并",
     "未知": "服务端下发奖励与概率不编"
-  }
+  },
+  "database_gzip_bytes": 52086417,
+  "shard_bytes": 8388608,
+  "database_parts": [
+    {
+      "path": "data/event_engine.sqlite.gz.part00",
+      "bytes": 8388608,
+      "sha256": "e5b3aec38e5fc95e03b796c227dbb315f43019051cd90017e71e8b6e0eb74bef"
+    },
+    {
+      "path": "data/event_engine.sqlite.gz.part01",
+      "bytes": 8388608,
+      "sha256": "9ab00b5f168acefc9ef9aa1c9fd20bf673f7bb4238c20e40b81cfd64383ac454"
+    },
+    {
+      "path": "data/event_engine.sqlite.gz.part02",
+      "bytes": 8388608,
+      "sha256": "86720a9470b88c79c1b46f5068a707e61a875b0d5a36cf1ac566a61fb6f2882d"
+    },
+    {
+      "path": "data/event_engine.sqlite.gz.part03",
+      "bytes": 8388608,
+      "sha256": "1a436772027aca45071f9b156bbe207c1ae408067c3c423a204eb9aee9ae87fb"
+    },
+    {
+      "path": "data/event_engine.sqlite.gz.part04",
+      "bytes": 8388608,
+      "sha256": "572a537d8b3dfa6e81f5d1e50af2b9afb91d60727cc66dc12776ac24d451a566"
+    },
+    {
+      "path": "data/event_engine.sqlite.gz.part05",
+      "bytes": 8388608,
+      "sha256": "876990da1ce7d3b1d45cb5eead4bdd1bc621eee696c312ee0969d892737cd978"
+    },
+    {
+      "path": "data/event_engine.sqlite.gz.part06",
+      "bytes": 1754769,
+      "sha256": "5fb7e8ee87fd38dfcbda6cfa3ae23fed3529d424f34b9bffdc648c1d602951ff"
+    }
+  ]
 }

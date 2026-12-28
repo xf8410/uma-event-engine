@@ -79,6 +79,30 @@ class EventEngine:
                     "SELECT card_id,choice_index,branch,skill_jp,skill_zh,hint_lv,kind,source_name,confidence "
                     "FROM event_hint_candidates WHERE story_id=? ORDER BY choice_index,kind,skill_jp", (sid,))
         return out
+    def story(self, q):
+        """逐句对话（剧情顺序）+ 选项 + Wiki 奖励对齐位置。q=story_id 或标题。"""
+        q = str(q)
+        out = self._rows("SELECT story_id,title_jp FROM story_cdn_events "
+                         "WHERE CAST(story_id AS TEXT)=? OR title_jp LIKE ? LIMIT 20",
+                         (q, f"%{q}%")) if self._has("story_lines") else []
+        for e in out:
+            sid = e["story_id"]
+            e["lines"] = self._rows(
+                "SELECT block_index,clip_index,line_index,prompt_index,speaker_jp,"
+                "text_jp,chara_id,text_type,next_block,difference_type,"
+                "difference_flag,is_choice_prompt FROM story_lines WHERE story_id=? "
+                "ORDER BY block_index,clip_index", (sid,))
+            e["choices"] = self._rows(
+                "SELECT block_index,clip_index,prompt_index,choice_index,choice_jp,"
+                "next_block,loop_exit_next_block,difference_type,difference_flag "
+                "FROM story_line_choices WHERE story_id=? "
+                "ORDER BY prompt_index,choice_index", (sid,))
+            if self._has("reward_alignment"):
+                e["reward_alignment"] = self._rows(
+                    "SELECT candidate_rowid,status,block_index,clip_index,prompt_index,"
+                    "choice_index,choice_jp_aligned,detail FROM reward_alignment "
+                    "WHERE story_id=? ORDER BY candidate_rowid", (sid,))
+        return out
     def rival(self, q, limit=500):
         q = str(q)
         return self._rows(

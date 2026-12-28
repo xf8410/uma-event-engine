@@ -7,7 +7,7 @@ def main(argv=None):
     as_json = "--json" in args; args = [a for a in args if a != "--json"]
     cmd = args[0] if args else "manifest"; q = args[1] if len(args) > 1 else ""
     eng = EventEngine()
-    fn = {"character": eng.character, "event": eng.event, "rival": eng.rival,
+    fn = {"character": eng.character, "event": eng.event, "story": eng.story, "rival": eng.rival,
           "rival-skills": eng.rival_skills, "hidden": eng.hidden, "skill": eng.skill}.get(cmd)
     result = eng.manifest() if cmd == "manifest" else fn(q) if fn else {"error": f"unknown command {cmd}"}
     print(json.dumps(result, ensure_ascii=False, indent=2 if as_json else None))

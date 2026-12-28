@@ -1,6 +1,6 @@
 # 赛马娘事件引擎（日服）
 
-介绍更新于2026-12-28。
+介绍更新于2026-12-29。
 
 ## 这是什么
 
@@ -42,7 +42,8 @@ python3 engine/query.py --watch 东海帝王 # 热加载
   characters / uma_cards / uma_skills / support_cards / support_hints / events /
   target_races / rivals / rival_full / rival_skills / hidden_events /
   hidden_event_candidates / event_reward_candidates / event_hint_candidates /
-  story_cdn_events / story_choices。
+  story_cdn_events / story_choices / story_lines / story_line_choices /
+  reward_alignment。
 - `docs/`：网站与热加载分片。
 - `tools/build.py`：从本地 master 提取物重建全部产物（输入不入仓）。
 - `docs/GAPS.md`：缺口与证据口径，什么定版、什么候选、什么未知。
@@ -51,7 +52,8 @@ python3 engine/query.py --watch 东海帝王 # 热加载
 
 - 角色 156 个目录；马娘卡 278 张；支援卡 572 张（SSR322/SR102/R148）；
   事件 20,857 条；目标比赛 1,716 行；强敌 7,370 行 + 强敌技能 37,409 行；
-  CDN story 16,916 条、选项 110,432 行；
+  CDN story 16,916 条、选项 110,432 行、逐句对话 580,696 句
+  （选项点 74,732、剧情顺序）、Wiki 奖励对齐 5,219 行（唯一对齐 5,019/5,155）；
   日服 Wiki 奖励候选 5,155 行、小/金技能提示候选 66 行；
   隐藏事件 76 条 + 候选 157 条（社区候选，未定版）。
 
@@ -75,5 +77,9 @@ python3 engine/query.py --watch 东海帝王 # 热加载
 多选提示 29,422。工具 `tools/extract_story_cdn.mjs` +
 `tools/import_story_cdn.py`，报告 `data/story-cdn-20261228/REPORT.md`。
 标题/选项/分支定版；**奖励效果不在 story 里**，仍服务端下发待采集/Wiki 候选。
+逐句对话 `story_lines`（580,696 句）+ `story_line_choices`（110,432 行）+
+`reward_alignment`（5,219 行）已入主库，2026-12-29 随主库 gzip 8MiB 分片
+（7 片）推公开仓，报告 `data/story-cdn-20261228/REPORT-lines-20261228.md`；
+查法 `eng.story(story_id)` / `python3 -m uma_event_engine --json story <story_id>`。
 
 数据来源：日服 master 实物提取 + CDN story 自提取 + 社区 Wiki 候选。角色与技能版权归 Cygames，同人非商用研究。

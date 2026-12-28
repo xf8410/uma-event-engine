@@ -1,7 +1,11 @@
 #!/usr/bin/env node
-// 自己从官方 CDN story 提取事件标题/选项/分支，不抄小黑板仓库。
+// 自己从官方 CDN story 提取事件标题/全部对话逐句/选项/分支，不抄小黑板仓库。
 // 链路：root manifest -> Android -> story 分类 manifest -> storytimeline_<story_id> bundle
-//       -> 自研解密（uma-cdn-decrypt）-> 只解析带 ChoiceDataList 的文本对象与带 Title 的主对象。
+//       -> 自研解密（uma-cdn-decrypt）-> 解析带 ChoiceDataList 的文本对象与带 Title 的主对象。
+// 顺序口径：文本对象在 SerializedFile 里的存放顺序不是剧情顺序；剧情顺序以主对象
+// BlockList 为准——BlockIndex 先后、块内 TextTrack.ClipList 的 PathID 先后。
+// 每句输出 lines[]（block_index/clip_index/speaker/text/next_block/choices），
+// 选项点（check event）在 lines 里 is_choice_prompt=1 并带 prompt_index（块顺序编号）。
 // 注意：选项奖励效果不在 story timeline 里（服务端下发），本工具不编效果。
 // 用法: node extract_story_cdn.mjs --ids ids.txt --out story-choices.jsonl [--concurrency 12] [--limit N]
 // ids.txt 每行一个 story_id；out 已存在的 story_id 自动跳过（断点续跑，只追加不覆盖）。
@@ -41,7 +45,29 @@ function childrenOf(type) {
   childrenCache.set(type, ch);
   return ch;
 }
-function readFast(buf, pos, type, idx) {
+// 只跳过不建值：主对象 BlockList 每块带巨大 CharacterTrackList，全量解析是主要耗时
+function skipFast(buf, pos, type, idx) {
+  const nodes = type.nodes, node = nodes[idx], t = type.resolved[idx].type;
+  const ch = childrenCache.get(type);
+  let p = pos;
+  if (t === 'string' || t === 'TypelessData') {
+    const n = buf.readInt32LE(p); p = (p + 4 + n + 3) & ~3;
+  } else if (t === 'Array') {
+    const n = buf.readInt32LE(p); p += 4;
+    const kids = ch[idx];
+    const elem = kids.length >= 2 ? kids[1] : kids[0];
+    for (let i = 0; i < n; i++) p = skipFast(buf, p, type, elem);
+  } else if (BASIC[t]) {
+    p += BASIC[t][1];
+  } else {
+    const kids = ch[idx];
+    if (!kids.length) p += node.size > 0 ? node.size : 0;
+    else for (const k of kids) p = skipFast(buf, p, type, k);
+  }
+  if (node.meta & 0x4000) p = (p + 3) & ~3;
+  return p;
+}
+function readFast(buf, pos, type, idx, keep = null) {
   const nodes = type.nodes, node = nodes[idx], t = type.resolved[idx].type;
   const ch = childrenCache.get(type);
   let p = pos, value;
@@ -53,11 +79,12 @@ function readFast(buf, pos, type, idx) {
     const kids = ch[idx];
     const elem = kids.length >= 2 ? kids[1] : kids[0];
     value = [];
-    for (let i = 0; i < n; i++) { const r = readFast(buf, p, type, elem); value.push(r.value); p = r.pos; }
+    for (let i = 0; i < n; i++) { const r = readFast(buf, p, type, elem, keep); value.push(r.value); p = r.pos; }
   } else if (BASIC[t]) {
     const [fn, sz] = BASIC[t];
+    // 64 位整数（如 m_PathID）超出 JS 安全整数，保留字符串防精度丢失
     value = t === 'bool' ? buf.readUInt8(p) !== 0
-      : sz === 8 ? Number(buf.readBigInt64LE(p)) : fn(buf).call(buf, p);
+      : sz === 8 ? String(buf.readBigInt64LE(p)) : fn(buf).call(buf, p);
     p += sz;
   } else if (t === 'TypelessData') {
     const n = buf.readInt32LE(p); p += 4;
@@ -67,7 +94,11 @@ function readFast(buf, pos, type, idx) {
     if (!kids.length) { const sz = node.size > 0 ? node.size : 0; value = buf.subarray(p, p + sz); p += sz; }
     else {
       value = {};
-      for (const k of kids) { const r = readFast(buf, p, type, k); value[type.resolved[k].name] = r.value; p = r.pos; }
+      for (const k of kids) {
+        const name = type.resolved[k].name;
+        if (keep && !keep.has(name)) { p = skipFast(buf, p, type, k); continue; }
+        const r = readFast(buf, p, type, k, keep); value[name] = r.value; p = r.pos;
+      }
     }
   }
   if (node.meta & 0x4000) p = (p + 3) & ~3;
@@ -145,7 +176,8 @@ function parseObjects(b, treeEnd) {
   const recs = []; let p = treeEnd + 4;
   for (let i = 0; i < count; i++) {
     p = align4(p);
-    recs.push({ byteStart: Number(b.readBigInt64LE(p + 8)), byteSize: b.readUInt32LE(p + 16),
+    recs.push({ pathId: String(b.readBigInt64LE(p)),
+                byteStart: Number(b.readBigInt64LE(p + 8)), byteSize: b.readUInt32LE(p + 16),
                 typeID: b.readUInt32LE(p + 20) });
     p += 24;
   }
@@ -160,8 +192,8 @@ function extractStory(decBuf) {
   const sf = Buffer.from(node.data);
   const { types, treeEnd } = parseTypes(sf);
   const recs = parseObjects(sf, treeEnd);
-  let title = '', storyIdInBundle = '', lines = 0;
-  const prompts = [];
+  let title = '', storyIdInBundle = '', blockList = [];
+  const textByPathId = new Map();
   for (const r of recs) {
     const t = types[r.typeID];
     if (!t) continue;
@@ -170,19 +202,64 @@ function extractStory(decBuf) {
     const isMain = names.includes('Title') && names.includes('StoryId');
     if (!isText && !isMain) continue;
     childrenOf(t);
-    const obj = readFast(sf, r.off, t, 0).value;
-    if (isMain) { title = obj.Title || ''; storyIdInBundle = obj.StoryId || ''; continue; }
-    lines++;
-    const choices = (obj.ChoiceDataList?.Array || []).map(c => ({
-      text: c.Text, next_block: c.NextBlock,
-      difference_type: c.DifferenceType, difference_flag: c.DifferenceFlag,
-    }));
-    if (choices.length) prompts.push({
-      speaker: obj.Name || '', prompt: obj.Text || '', next_block: obj.NextBlock,
-      difference_type: obj.DifferenceType, difference_flag: obj.DifferenceFlag, choices,
+    const keep = isMain
+      ? new Set(['Title', 'StoryId', 'BlockList', 'Array', 'BlockIndex', 'TextTrack', 'ClipList', 'm_PathID'])
+      : new Set(['Name', 'Text', 'CharaId', 'Type', 'NextBlock', 'DifferenceType',
+                 'DifferenceFlag', 'ChoiceDataList', 'Array', 'LoopExitNextBlock']);
+    const obj = readFast(sf, r.off, t, 0, keep).value;
+    if (isMain) {
+      title = obj.Title || ''; storyIdInBundle = obj.StoryId || '';
+      blockList = obj.BlockList?.Array || [];
+      continue;
+    }
+    textByPathId.set(r.pathId, obj);
+  }
+  // 剧情顺序 = BlockList 的 BlockIndex 先后 + 块内 TextTrack.ClipList 先后
+  const lines = [], referenced = new Set();
+  const blocks = [...blockList].sort((a, b) => a.BlockIndex - b.BlockIndex);
+  for (const blk of blocks) {
+    const clips = blk.TextTrack?.ClipList?.Array || [];
+    clips.forEach((clip, clipIndex) => {
+      const pid = String(clip.m_PathID);
+      const obj = textByPathId.get(pid);
+      if (!obj) { lines.push({ block_index: blk.BlockIndex, clip_index: clipIndex,
+        missing_path_id: pid }); return; }
+      referenced.add(pid);
+      lines.push(lineOf(obj, blk.BlockIndex, clipIndex));
     });
   }
-  return { title, story_id_in_bundle: storyIdInBundle, text_lines: lines, prompts };
+  // 未被任何块引用的文本对象也保留（不丢），block_index=-1 排在最后
+  let orphanIndex = 0;
+  for (const [pid, obj] of textByPathId)
+    if (!referenced.has(pid)) lines.push(lineOf(obj, -1, orphanIndex++));
+  // 选项点（check event）按剧情顺序编号 prompt_index
+  const prompts = [];
+  for (const ln of lines) {
+    if (ln.choices?.length) {
+      ln.prompt_index = prompts.length;
+      prompts.push({ speaker: ln.speaker, prompt: ln.text, next_block: ln.next_block,
+        block_index: ln.block_index, clip_index: ln.clip_index,
+        difference_type: ln.difference_type, difference_flag: ln.difference_flag,
+        choices: ln.choices });
+    } else ln.prompt_index = -1;
+  }
+  return { title, story_id_in_bundle: storyIdInBundle, text_lines: textByPathId.size,
+           block_count: blocks.length, orphan_lines: orphanIndex, lines, prompts };
+}
+
+function lineOf(obj, blockIndex, clipIndex) {
+  return {
+    block_index: blockIndex, clip_index: clipIndex,
+    speaker: obj.Name || '', text: obj.Text || '',
+    chara_id: obj.CharaId ?? -1, text_type: obj.Type ?? 0,
+    next_block: obj.NextBlock,
+    difference_type: obj.DifferenceType, difference_flag: obj.DifferenceFlag,
+    choices: (obj.ChoiceDataList?.Array || []).map(c => ({
+      text: c.Text, next_block: c.NextBlock,
+      loop_exit_next_block: c.LoopExitNextBlock ?? -1,
+      difference_type: c.DifferenceType, difference_flag: c.DifferenceFlag,
+    })),
+  };
 }
 
 const man = await storyManifest();

@@ -1,4 +1,4 @@
-# 目录说明（2026-12-28）
+# 目录说明（2026-12-29）
 
 ```
 uma-event-engine/
@@ -6,7 +6,7 @@ uma-event-engine/
 ├── uma_event_engine/          AI 可调用 Python 包（__init__ API + __main__ CLI）
 ├── engine/query.py            旧快查入口（兼容保留，--watch 热加载）
 ├── data/
-│   ├── event_engine.sqlite.gz.partNN  主库分片（首次调用自动解压；156角色/20857事件/110432选项/7370强敌）
+│   ├── event_engine.sqlite.gz.partNN  主库分片（gzip 8MiB/片共7片，首次调用自动解压；156角色/20857事件/580696逐句/110432选项/7370强敌）
 │   ├── manifest.json          表行数、列名、库 SHA-256、入口、证据口径
 │   ├── schema.sql             全部表结构
 │   ├── wiki-jp-20261228/      日服 Wiki 奖励/小技能抄录输入（候选）
