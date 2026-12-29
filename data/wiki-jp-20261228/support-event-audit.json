@@ -18,14 +18,14 @@
   "support_card": {
    "unique_story": 1217,
    "title_none": 0,
-   "with_reward_candidate": 34,
-   "missing": 1183
+   "with_reward_candidate": 167,
+   "missing": 1050
   },
   "support_chara": {
    "unique_story": 502,
    "title_none": 86,
-   "with_reward_candidate": 35,
-   "missing": 467
+   "with_reward_candidate": 145,
+   "missing": 357
   },
   "system": {
    "unique_story": 1650,
@@ -34,13 +34,313 @@
    "missing": 1514
   }
  },
- "support_cards_total": 572,
+ "support_cards_total": 575,
  "support_cards_filled": [
+  {
+   "card_id": 30265,
+   "name_jp": "[氷結晶の静域]アドマイヤグルーヴ",
+   "rarity": "SSR",
+   "chara_id": 1118
+  },
+  {
+   "card_id": 30266,
+   "name_jp": "[この先の未来で]クロノジェネシス",
+   "rarity": "SSR",
+   "chara_id": 1133
+  },
+  {
+   "card_id": 30267,
+   "name_jp": "[カルストンライトオ、猫です]カルストンライトオ",
+   "rarity": "SSR",
+   "chara_id": 1120
+  },
+  {
+   "card_id": 30268,
+   "name_jp": "[今宵、我が君のために]デュランダル",
+   "rarity": "SSR",
+   "chara_id": 1121
+  },
+  {
+   "card_id": 30269,
+   "name_jp": "[今日が楽しかったから、]ダンツフレーム",
+   "rarity": "SSR",
+   "chara_id": 1092
+  },
+  {
+   "card_id": 30270,
+   "name_jp": "[Inseparable]ダイイチルビー",
+   "rarity": "SSR",
+   "chara_id": 1085
+  },
+  {
+   "card_id": 30271,
+   "name_jp": "[壇上より魔法を込めて]フジキセキ",
+   "rarity": "SSR",
+   "chara_id": 1005
+  },
+  {
+   "card_id": 30272,
+   "name_jp": "[Zirkus der Träume]エイシンフラッシュ",
+   "rarity": "SSR",
+   "chara_id": 1037
+  },
+  {
+   "card_id": 30273,
+   "name_jp": "[All-Out Brilliance]トーセンジョーダン",
+   "rarity": "SSR",
+   "chara_id": 1048
+  },
+  {
+   "card_id": 30274,
+   "name_jp": "[決意のフローラ]カレンブーケドール",
+   "rarity": "SSR",
+   "chara_id": 1134
+  },
+  {
+   "card_id": 30275,
+   "name_jp": "[天才的ユートピア]トウカイテイオー",
+   "rarity": "SSR",
+   "chara_id": 1003
+  },
+  {
+   "card_id": 30276,
+   "name_jp": "[ゆるり、ゆこま旅館]保科健子",
+   "rarity": "SSR",
+   "chara_id": 9050
+  },
+  {
+   "card_id": 30277,
+   "name_jp": "[無機の闘志]ミホノブルボン",
+   "rarity": "SSR",
+   "chara_id": 1026
+  },
+  {
+   "card_id": 30278,
+   "name_jp": "[激録！爆走トナカイ事件]ゴールドシップ",
+   "rarity": "SSR",
+   "chara_id": 1007
+  },
+  {
+   "card_id": 30279,
+   "name_jp": "[ぬくもりのノエル]フェノーメノ",
+   "rarity": "SSR",
+   "chara_id": 1127
+  },
+  {
+   "card_id": 30280,
+   "name_jp": "[黄金の夢に溺れよ]オルフェーヴル",
+   "rarity": "SSR",
+   "chara_id": 1115
+  },
+  {
+   "card_id": 30281,
+   "name_jp": "[故郷に錦を飾るんでい！]イナリワン",
+   "rarity": "SSR",
+   "chara_id": 1034
+  },
+  {
+   "card_id": 30282,
+   "name_jp": "[心覚えし、京の華]エアグルーヴ",
+   "rarity": "SSR",
+   "chara_id": 1018
+  },
+  {
+   "card_id": 30283,
+   "name_jp": "[ゆかし、きらめきの旅路]ファインモーション",
+   "rarity": "SSR",
+   "chara_id": 1022
+  },
+  {
+   "card_id": 30284,
+   "name_jp": "[琴線弾きて、風光る]バブルガムフェロー",
+   "rarity": "SSR",
+   "chara_id": 1124
+  },
+  {
+   "card_id": 30285,
+   "name_jp": "[私のためのショッピング]キングヘイロー",
+   "rarity": "SSR",
+   "chara_id": 1061
+  },
+  {
+   "card_id": 30286,
+   "name_jp": "[吉兆招福チョコ来たる]マチカネフクキタル",
+   "rarity": "SSR",
+   "chara_id": 1056
+  },
+  {
+   "card_id": 30287,
+   "name_jp": "[星跨ぐメッセージ]ネオユニヴァース",
+   "rarity": "SSR",
+   "chara_id": 1105
+  },
+  {
+   "card_id": 30288,
+   "name_jp": "[ギュッとしてマイフレンド]サイレンススズカ",
+   "rarity": "SSR",
+   "chara_id": 1002
+  },
+  {
+   "card_id": 30289,
+   "name_jp": "[Innovator]フォーエバーヤング",
+   "rarity": "SSR",
+   "chara_id": 1138
+  },
+  {
+   "card_id": 30290,
+   "name_jp": "[American Dream]カジノドライヴ",
+   "rarity": "SSR",
+   "chara_id": 1139
+  },
+  {
+   "card_id": 30291,
+   "name_jp": "[Let's Go Together!]ヴィクトワールピサ",
+   "rarity": "SSR",
+   "chara_id": 1143
+  },
+  {
+   "card_id": 30292,
+   "name_jp": "[響け、二人の凱歌]マルシュロレーヌ",
+   "rarity": "SSR",
+   "chara_id": 1140
+  },
+  {
+   "card_id": 30293,
+   "name_jp": "[白に至る純真]デアリングタクト",
+   "rarity": "SSR",
+   "chara_id": 1075
+  },
+  {
+   "card_id": 30294,
+   "name_jp": "[白に至る覚悟]デアリングハート",
+   "rarity": "SSR",
+   "chara_id": 1112
+  },
+  {
+   "card_id": 30295,
+   "name_jp": "[花ども集いて束となる]カレンブーケドール",
+   "rarity": "SSR",
+   "chara_id": 1134
+  },
+  {
+   "card_id": 30296,
+   "name_jp": "[単焦点でつかまえて]アストンマーチャン",
+   "rarity": "SSR",
+   "chara_id": 1087
+  },
+  {
+   "card_id": 30297,
+   "name_jp": "[全てに挑む勇ましき者]アグネスデジタル",
+   "rarity": "SSR",
+   "chara_id": 1019
+  },
+  {
+   "card_id": 30298,
+   "name_jp": "[刀光散らしてClash！]タップダンスシチー",
+   "rarity": "SSR",
+   "chara_id": 1107
+  },
+  {
+   "card_id": 30299,
+   "name_jp": "[無辺際ラボラトリィ]アグネスタキオン",
+   "rarity": "SSR",
+   "chara_id": 1032
+  },
+  {
+   "card_id": 30300,
+   "name_jp": "[賑やかな未来を乗せて走れ！]サクラチヨノオー",
+   "rarity": "SSR",
+   "chara_id": 1069
+  },
+  {
+   "card_id": 30301,
+   "name_jp": "[スマイル・エバーアフター]グランアレグリア",
+   "rarity": "SSR",
+   "chara_id": 1131
+  },
+  {
+   "card_id": 30302,
+   "name_jp": "[永久の誓い、永久の輝き]サトノダイヤモンド",
+   "rarity": "SSR",
+   "chara_id": 1067
+  },
+  {
+   "card_id": 30303,
+   "name_jp": "[『ずーっと一緒、だぞー！』]ブラストワンピース",
+   "rarity": "SSR",
+   "chara_id": 1128
+  },
+  {
+   "card_id": 30304,
+   "name_jp": "[その執念は怒濤が如く]メイショウドトウ",
+   "rarity": "SSR",
+   "chara_id": 1058
+  },
+  {
+   "card_id": 30305,
+   "name_jp": "[一杯のノスタルジア]駿川たづな",
+   "rarity": "SSR",
+   "chara_id": 9001
+  },
+  {
+   "card_id": 30306,
+   "name_jp": "[両手いっぱい、小倉愛]ナイスネイチャ",
+   "rarity": "SSR",
+   "chara_id": 1060
+  },
+  {
+   "card_id": 30307,
+   "name_jp": "[巻頭カラーの夏]キセキ",
+   "rarity": "SSR",
+   "chara_id": 1137
+  },
+  {
+   "card_id": 30308,
+   "name_jp": "[夏空チルタイム]アーモンドアイ",
+   "rarity": "SSR",
+   "chara_id": 1129
+  },
+  {
+   "card_id": 30309,
+   "name_jp": "[天才的ガチエモSUMMER!!]フサイチパンドラ",
+   "rarity": "SSR",
+   "chara_id": 1113
+  },
+  {
+   "card_id": 30310,
+   "name_jp": "[ガブッと、笑顔に]レッドディザイア",
+   "rarity": "SSR",
+   "chara_id": 1136
+  },
+  {
+   "card_id": 30311,
+   "name_jp": "[As if Guided]エフフォーリア",
+   "rarity": "SSR",
+   "chara_id": 1146
+  },
   {
    "card_id": 30312,
    "name_jp": "[時に交わる海と空]ミスターシービー",
    "rarity": "SSR",
    "chara_id": 1057
+  },
+  {
+   "card_id": 30313,
+   "name_jp": "[Endless Game]ルーラーシップ",
+   "rarity": "SSR",
+   "chara_id": 1145
+  },
+  {
+   "card_id": 30314,
+   "name_jp": "[わたしときみの交換こ♪]ハルウララ",
+   "rarity": "SSR",
+   "chara_id": 1052
+  },
+  {
+   "card_id": 30315,
+   "name_jp": "[ちょいワルヒーロー、見参！]ビコーペガサス",
+   "rarity": "SSR",
+   "chara_id": 1054
   },
   {
    "card_id": 30316,
@@ -3171,304 +3471,22 @@
    "chara_id": 1135
   },
   {
-   "card_id": 30265,
-   "name_jp": "[氷結晶の静域]アドマイヤグルーヴ",
+   "card_id": 30329,
+   "name_jp": "[紅蓮を纏いて]カツラギエース",
    "rarity": "SSR",
-   "chara_id": 1118
+   "chara_id": 1104
   },
   {
-   "card_id": 30266,
-   "name_jp": "[この先の未来で]クロノジェネシス",
+   "card_id": 30330,
+   "name_jp": "[春待月、恵風吹きて]メジロブライト",
    "rarity": "SSR",
-   "chara_id": 1133
+   "chara_id": 1074
   },
   {
-   "card_id": 30267,
-   "name_jp": "[カルストンライトオ、猫です]カルストンライトオ",
+   "card_id": 30331,
+   "name_jp": "[ゆく年くる年、健やかに]ツルマルツヨシ",
    "rarity": "SSR",
-   "chara_id": 1120
-  },
-  {
-   "card_id": 30268,
-   "name_jp": "[今宵、我が君のために]デュランダル",
-   "rarity": "SSR",
-   "chara_id": 1121
-  },
-  {
-   "card_id": 30269,
-   "name_jp": "[今日が楽しかったから、]ダンツフレーム",
-   "rarity": "SSR",
-   "chara_id": 1092
-  },
-  {
-   "card_id": 30270,
-   "name_jp": "[Inseparable]ダイイチルビー",
-   "rarity": "SSR",
-   "chara_id": 1085
-  },
-  {
-   "card_id": 30271,
-   "name_jp": "[壇上より魔法を込めて]フジキセキ",
-   "rarity": "SSR",
-   "chara_id": 1005
-  },
-  {
-   "card_id": 30272,
-   "name_jp": "[Zirkus der Träume]エイシンフラッシュ",
-   "rarity": "SSR",
-   "chara_id": 1037
-  },
-  {
-   "card_id": 30273,
-   "name_jp": "[All-Out Brilliance]トーセンジョーダン",
-   "rarity": "SSR",
-   "chara_id": 1048
-  },
-  {
-   "card_id": 30274,
-   "name_jp": "[決意のフローラ]カレンブーケドール",
-   "rarity": "SSR",
-   "chara_id": 1134
-  },
-  {
-   "card_id": 30275,
-   "name_jp": "[天才的ユートピア]トウカイテイオー",
-   "rarity": "SSR",
-   "chara_id": 1003
-  },
-  {
-   "card_id": 30276,
-   "name_jp": "[ゆるり、ゆこま旅館]保科健子",
-   "rarity": "SSR",
-   "chara_id": 9050
-  },
-  {
-   "card_id": 30277,
-   "name_jp": "[無機の闘志]ミホノブルボン",
-   "rarity": "SSR",
-   "chara_id": 1026
-  },
-  {
-   "card_id": 30278,
-   "name_jp": "[激録！爆走トナカイ事件]ゴールドシップ",
-   "rarity": "SSR",
-   "chara_id": 1007
-  },
-  {
-   "card_id": 30279,
-   "name_jp": "[ぬくもりのノエル]フェノーメノ",
-   "rarity": "SSR",
-   "chara_id": 1127
-  },
-  {
-   "card_id": 30280,
-   "name_jp": "[黄金の夢に溺れよ]オルフェーヴル",
-   "rarity": "SSR",
-   "chara_id": 1115
-  },
-  {
-   "card_id": 30281,
-   "name_jp": "[故郷に錦を飾るんでい！]イナリワン",
-   "rarity": "SSR",
-   "chara_id": 1034
-  },
-  {
-   "card_id": 30282,
-   "name_jp": "[心覚えし、京の華]エアグルーヴ",
-   "rarity": "SSR",
-   "chara_id": 1018
-  },
-  {
-   "card_id": 30283,
-   "name_jp": "[ゆかし、きらめきの旅路]ファインモーション",
-   "rarity": "SSR",
-   "chara_id": 1022
-  },
-  {
-   "card_id": 30284,
-   "name_jp": "[琴線弾きて、風光る]バブルガムフェロー",
-   "rarity": "SSR",
-   "chara_id": 1124
-  },
-  {
-   "card_id": 30285,
-   "name_jp": "[私のためのショッピング]キングヘイロー",
-   "rarity": "SSR",
-   "chara_id": 1061
-  },
-  {
-   "card_id": 30286,
-   "name_jp": "[吉兆招福チョコ来たる]マチカネフクキタル",
-   "rarity": "SSR",
-   "chara_id": 1056
-  },
-  {
-   "card_id": 30287,
-   "name_jp": "[星跨ぐメッセージ]ネオユニヴァース",
-   "rarity": "SSR",
-   "chara_id": 1105
-  },
-  {
-   "card_id": 30288,
-   "name_jp": "[ギュッとしてマイフレンド]サイレンススズカ",
-   "rarity": "SSR",
-   "chara_id": 1002
-  },
-  {
-   "card_id": 30289,
-   "name_jp": "[Innovator]フォーエバーヤング",
-   "rarity": "SSR",
-   "chara_id": 1138
-  },
-  {
-   "card_id": 30290,
-   "name_jp": "[American Dream]カジノドライヴ",
-   "rarity": "SSR",
-   "chara_id": 1139
-  },
-  {
-   "card_id": 30291,
-   "name_jp": "[Let's Go Together!]ヴィクトワールピサ",
-   "rarity": "SSR",
-   "chara_id": 1143
-  },
-  {
-   "card_id": 30292,
-   "name_jp": "[響け、二人の凱歌]マルシュロレーヌ",
-   "rarity": "SSR",
-   "chara_id": 1140
-  },
-  {
-   "card_id": 30293,
-   "name_jp": "[白に至る純真]デアリングタクト",
-   "rarity": "SSR",
-   "chara_id": 1075
-  },
-  {
-   "card_id": 30294,
-   "name_jp": "[白に至る覚悟]デアリングハート",
-   "rarity": "SSR",
-   "chara_id": 1112
-  },
-  {
-   "card_id": 30295,
-   "name_jp": "[花ども集いて束となる]カレンブーケドール",
-   "rarity": "SSR",
-   "chara_id": 1134
-  },
-  {
-   "card_id": 30296,
-   "name_jp": "[単焦点でつかまえて]アストンマーチャン",
-   "rarity": "SSR",
-   "chara_id": 1087
-  },
-  {
-   "card_id": 30297,
-   "name_jp": "[全てに挑む勇ましき者]アグネスデジタル",
-   "rarity": "SSR",
-   "chara_id": 1019
-  },
-  {
-   "card_id": 30298,
-   "name_jp": "[刀光散らしてClash！]タップダンスシチー",
-   "rarity": "SSR",
-   "chara_id": 1107
-  },
-  {
-   "card_id": 30299,
-   "name_jp": "[無辺際ラボラトリィ]アグネスタキオン",
-   "rarity": "SSR",
-   "chara_id": 1032
-  },
-  {
-   "card_id": 30300,
-   "name_jp": "[賑やかな未来を乗せて走れ！]サクラチヨノオー",
-   "rarity": "SSR",
-   "chara_id": 1069
-  },
-  {
-   "card_id": 30301,
-   "name_jp": "[スマイル・エバーアフター]グランアレグリア",
-   "rarity": "SSR",
-   "chara_id": 1131
-  },
-  {
-   "card_id": 30302,
-   "name_jp": "[永久の誓い、永久の輝き]サトノダイヤモンド",
-   "rarity": "SSR",
-   "chara_id": 1067
-  },
-  {
-   "card_id": 30303,
-   "name_jp": "[『ずーっと一緒、だぞー！』]ブラストワンピース",
-   "rarity": "SSR",
-   "chara_id": 1128
-  },
-  {
-   "card_id": 30304,
-   "name_jp": "[その執念は怒濤が如く]メイショウドトウ",
-   "rarity": "SSR",
-   "chara_id": 1058
-  },
-  {
-   "card_id": 30305,
-   "name_jp": "[一杯のノスタルジア]駿川たづな",
-   "rarity": "SSR",
-   "chara_id": 9001
-  },
-  {
-   "card_id": 30306,
-   "name_jp": "[両手いっぱい、小倉愛]ナイスネイチャ",
-   "rarity": "SSR",
-   "chara_id": 1060
-  },
-  {
-   "card_id": 30307,
-   "name_jp": "[巻頭カラーの夏]キセキ",
-   "rarity": "SSR",
-   "chara_id": 1137
-  },
-  {
-   "card_id": 30308,
-   "name_jp": "[夏空チルタイム]アーモンドアイ",
-   "rarity": "SSR",
-   "chara_id": 1129
-  },
-  {
-   "card_id": 30309,
-   "name_jp": "[天才的ガチエモSUMMER!!]フサイチパンドラ",
-   "rarity": "SSR",
-   "chara_id": 1113
-  },
-  {
-   "card_id": 30310,
-   "name_jp": "[ガブッと、笑顔に]レッドディザイア",
-   "rarity": "SSR",
-   "chara_id": 1136
-  },
-  {
-   "card_id": 30311,
-   "name_jp": "[As if Guided]エフフォーリア",
-   "rarity": "SSR",
-   "chara_id": 1146
-  },
-  {
-   "card_id": 30313,
-   "name_jp": "[Endless Game]ルーラーシップ",
-   "rarity": "SSR",
-   "chara_id": 1145
-  },
-  {
-   "card_id": 30314,
-   "name_jp": "[わたしときみの交換こ♪]ハルウララ",
-   "rarity": "SSR",
-   "chara_id": 1052
-  },
-  {
-   "card_id": 30315,
-   "name_jp": "[ちょいワルヒーロー、見参！]ビコーペガサス",
-   "rarity": "SSR",
-   "chara_id": 1054
+   "chara_id": 1073
   }
  ]
 }

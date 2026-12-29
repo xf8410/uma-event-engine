@@ -1,0 +1,1624 @@
+{
+  "note": "只抄日服Wikiru育成イベント表，2026-12-29抓取；清单batch50-20261229-list.json索引0-9共10卡，每卡random_chara前2标题+chain标题，story_id/title按清单（30306连续3清单作【??】可変的レアリティ、Wikiru作【??】可変的リアリティ，标题从清单；30309随机2清单作テイク＆テイク、Wikiru作テイク&テイク；30306随机标题清单全角括号、Wikiru半角）。9卡查到并逐选项抄录；30305［一杯のノスタルジア］駿川たづな为友人卡、清单chain=[]，random_chara前2『連絡が届いた！』400006114/『労いのエール』400006115在Wikiru该卡页未载（卡页随机为『選んだ生き方』、连续1为『深夜のファミレス、あとラーメン』），站内仅更新履歴提及两标题，未查到选项/奖励，events留空、missing明示，不编造。冲突/无标签第二行并列confidence=conflict：30311连续3三选项各第二行、30309连续1第二行体力+5絆+5、30306连续1第二行体力+5賢さ+5絆+10（Wikiru均无成功/失败标签）。hint_skills kind按Wikiru育成イベントで取得表レアリティ：レア=gold、ノーマル=small；技能中文名为语义译名候选。",
+  "cards": [
+    {
+      "card_id": 30315,
+      "card_jp": "[ちょいワルヒーロー、見参！]ビコーペガサス",
+      "chara_id": 1054,
+      "events": [
+        {
+          "story_id": 801054001,
+          "title_jp": "ヒーローの苦悩",
+          "choice_index": 0,
+          "choice_jp": "力は温存しとかないと",
+          "branch": "ランダム",
+          "rewards_jp": "体力+15 絆+5",
+          "rewards_zh": "体力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801054001,
+          "title_jp": "ヒーローの苦悩",
+          "choice_index": 1,
+          "choice_jp": "今のうちに鍛えておこう！",
+          "branch": "ランダム",
+          "rewards_jp": "体力+5 パワー+5 絆+5",
+          "rewards_zh": "体力+5 力量+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801054002,
+          "title_jp": "必殺技を手に入れろ！",
+          "choice_index": 0,
+          "choice_jp": "ストライク、カッコ良さそうだ",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『短距離直線○』のヒントLv+1",
+          "rewards_zh": "羁绊+5 短距离直线○提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "短距離直線○",
+              "name_zh": "短距离直线○",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801054002,
+          "title_jp": "必殺技を手に入れろ！",
+          "choice_index": 1,
+          "choice_jp": "無茶はしない方がいいよ",
+          "branch": "ランダム",
+          "rewards_jp": "体力+30 絆+5",
+          "rewards_zh": "体力+30 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830315001,
+          "title_jp": "翔ろ！小さな最強ストライカー",
+          "choice_index": 0,
+          "choice_jp": "ああ、本当にカッコよかった！",
+          "branch": "連続1",
+          "rewards_jp": "やる気+1 根性+25 絆+5",
+          "rewards_zh": "干劲+1 根性+25 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830315001,
+          "title_jp": "翔ろ！小さな最強ストライカー",
+          "choice_index": 1,
+          "choice_jp": "ふたりは名コンビだな",
+          "branch": "連続1",
+          "rewards_jp": "体力+15 根性+15 絆+5",
+          "rewards_zh": "体力+15 根性+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830315002,
+          "title_jp": "緊急指令：闇取引を阻止せよ",
+          "choice_index": 0,
+          "choice_jp": "へえ、頑張ったんだな、ビコー！",
+          "branch": "連続2",
+          "rewards_jp": "パワー+5 根性+10 絆+5 『弾ける足取り』のヒントLv+1",
+          "rewards_zh": "力量+5 根性+10 羁绊+5 迸发步伐提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "弾ける足取り",
+              "name_zh": "迸发步伐",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830315002,
+          "title_jp": "緊急指令：闇取引を阻止せよ",
+          "choice_index": 1,
+          "choice_jp": "そういう時は大人を頼ってね",
+          "branch": "連続2",
+          "rewards_jp": "体力+15 根性+15 絆+5",
+          "rewards_zh": "体力+15 根性+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830315003,
+          "title_jp": "心に愛と使命を、街には平和を",
+          "choice_index": 0,
+          "choice_jp": "さすが警察官の子どもたちだな",
+          "branch": "連続3",
+          "rewards_jp": "パワー+10 根性+15 絆+5 『気骨稜稜』のヒントLv+1 『堅忍果決』のヒントLv+1",
+          "rewards_zh": "力量+10 根性+15 羁绊+5 气骨棱棱提示Lv+1 坚忍果决提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "気骨稜稜",
+              "name_zh": "气骨棱棱",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "堅忍果決",
+              "name_zh": "坚忍果决",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830315003,
+          "title_jp": "心に愛と使命を、街には平和を",
+          "choice_index": 1,
+          "choice_jp": "住民の平和を守ったんだ。大したものだよ",
+          "branch": "連続3",
+          "rewards_jp": "根性+25 絆+5 『堅忍果決』のヒントLv+1 『初嵐』のヒントLv+1",
+          "rewards_zh": "根性+25 羁绊+5 坚忍果决提示Lv+1 初岚提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "堅忍果決",
+              "name_zh": "坚忍果决",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "初嵐",
+              "name_zh": "初岚",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%81%A1%E3%82%87%E3%81%84%E3%83%AF%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%80%81%E8%A6%8B%E5%8F%82%EF%BC%81%EF%BC%BD%E3%83%93%E3%82%B3%E3%83%BC%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30314,
+      "card_jp": "[わたしときみの交換こ♪]ハルウララ",
+      "chara_id": 1052,
+      "events": [
+        {
+          "story_id": 801052001,
+          "title_jp": "うららん☆テスト勉強",
+          "choice_index": 0,
+          "choice_jp": "リズムに合わせると覚えやすいぞ",
+          "branch": "ランダム",
+          "rewards_jp": "体力+10 賢さ+5 絆+5",
+          "rewards_zh": "体力+10 智力+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801052001,
+          "title_jp": "うららん☆テスト勉強",
+          "choice_index": 1,
+          "choice_jp": "ご褒美があるとやる気が出るぞ",
+          "branch": "ランダム",
+          "rewards_jp": "やる気+1 賢さ+5 絆+5",
+          "rewards_zh": "干劲+1 智力+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801052002,
+          "title_jp": "うららん☆ふくへーダッシュ！",
+          "choice_index": 0,
+          "choice_jp": "伏兵の正しい意味を教える",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『伏兵○』のヒントLv+1",
+          "rewards_zh": "羁绊+5 伏兵○提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "伏兵○",
+              "name_zh": "伏兵○",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801052002,
+          "title_jp": "うららん☆ふくへーダッシュ！",
+          "choice_index": 1,
+          "choice_jp": "休んだほうがいいと伝える",
+          "branch": "ランダム",
+          "rewards_jp": "体力+10 やる気+1 絆+5",
+          "rewards_zh": "体力+10 干劲+1 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830314001,
+          "title_jp": "トレセン学園プリン失踪事件",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1",
+          "rewards_jp": "体力+10 やる気+1 パワー+15 絆+5",
+          "rewards_zh": "体力+10 干劲+1 力量+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830314002,
+          "title_jp": "名探偵の誕生",
+          "choice_index": 0,
+          "choice_jp": "悩みを解決する名探偵？",
+          "branch": "連続2",
+          "rewards_jp": "パワー+15 絆+5 『盛り返し』のヒントLv+1",
+          "rewards_zh": "力量+15 羁绊+5 卷土重来提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "盛り返し",
+              "name_zh": "卷土重来",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830314002,
+          "title_jp": "名探偵の誕生",
+          "choice_index": 1,
+          "choice_jp": "ウララは人助けをしてて、すごいな",
+          "branch": "連続2",
+          "rewards_jp": "パワー+20 スキルPt+10 絆+5",
+          "rewards_zh": "力量+20 技能Pt+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830314003,
+          "title_jp": "名探偵の流儀",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "パワー+15 スキルPt+10 絆+5 『チャート急上昇！』のヒントLv+2 『開けろ風穴！』のヒントLv+1",
+          "rewards_zh": "力量+15 技能Pt+10 羁绊+5 榜单急升！提示Lv+2 打开风穴！提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "チャート急上昇！",
+              "name_zh": "榜单急升！",
+              "hint_lv": 2,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "開けろ風穴！",
+              "name_zh": "打开风穴！",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E3%81%8D%E3%81%BF%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%93%E2%99%AA%EF%BC%BD%E3%83%8F%E3%83%AB%E3%82%A6%E3%83%A9%E3%83%A9",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30313,
+      "card_jp": "[Endless Game]ルーラーシップ",
+      "chara_id": 1145,
+      "events": [
+        {
+          "story_id": 801145001,
+          "title_jp": "勝敗は裏返る",
+          "choice_index": 0,
+          "choice_jp": "受けて立つ！",
+          "branch": "ランダム",
+          "rewards_jp": "パワー+20 絆+5",
+          "rewards_zh": "力量+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801145001,
+          "title_jp": "勝敗は裏返る",
+          "choice_index": 1,
+          "choice_jp": "やめておこうかな……",
+          "branch": "ランダム",
+          "rewards_jp": "賢さ+20 絆+5",
+          "rewards_zh": "智力+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801145002,
+          "title_jp": "確約されていない勝利",
+          "choice_index": 0,
+          "choice_jp": "でも新しい売り場は分かったよね",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『覇気十分』のヒントLv+1",
+          "rewards_zh": "羁绊+5 霸气十足提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "覇気十分",
+              "name_zh": "霸气十足",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801145002,
+          "title_jp": "確約されていない勝利",
+          "choice_index": 1,
+          "choice_jp": "諦めずおばちゃんに聞いてみよう！",
+          "branch": "ランダム",
+          "rewards_jp": "スキルPt+15 絆+5",
+          "rewards_zh": "技能Pt+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830313001,
+          "title_jp": "集え、最強？の猛者たち",
+          "choice_index": 0,
+          "choice_jp": "悩んでるみたいだけど、大丈夫？",
+          "branch": "連続1",
+          "rewards_jp": "スタミナ+15 絆+5",
+          "rewards_zh": "耐力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830313001,
+          "title_jp": "集え、最強？の猛者たち",
+          "choice_index": 1,
+          "choice_jp": "うわ、びっくりした！",
+          "branch": "連続1",
+          "rewards_jp": "体力+15 絆+5",
+          "rewards_zh": "体力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830313002,
+          "title_jp": "カードは配られた",
+          "choice_index": 0,
+          "choice_jp": "優勝、期待してるぞ！",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 スタミナ+10 絆+5",
+          "rewards_zh": "干劲+1 耐力+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830313002,
+          "title_jp": "カードは配られた",
+          "choice_index": 1,
+          "choice_jp": "その口ぶり……自信があるんだな",
+          "branch": "連続2",
+          "rewards_jp": "体力+15 絆+5",
+          "rewards_zh": "体力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830313003,
+          "title_jp": "最強のチーム",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "体力+5 スタミナ+10 絆+5 『決死の覚悟』のヒントLv+1",
+          "rewards_zh": "体力+5 耐力+10 羁绊+5 决死觉悟提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "決死の覚悟",
+              "name_zh": "决死觉悟",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBEndless%20Game%EF%BC%BD%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30311,
+      "card_jp": "[As if Guided]エフフォーリア",
+      "chara_id": 1146,
+      "events": [
+        {
+          "story_id": 801146001,
+          "title_jp": "運命と共同体な淑女",
+          "choice_index": 0,
+          "choice_jp": "好きなもの食べると、疲れとれるよね",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+15 パワー+15 絆+5",
+          "rewards_zh": "速度+15 力量+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801146001,
+          "title_jp": "運命と共同体な淑女",
+          "choice_index": 1,
+          "choice_jp": "普通のベリー系アイスなら知ってるけど……",
+          "branch": "ランダム",
+          "rewards_jp": "スキルPt+40 絆+5",
+          "rewards_zh": "技能Pt+40 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801146002,
+          "title_jp": "運命共同体な僕ら",
+          "choice_index": 0,
+          "choice_jp": "おお、今日は押されなかったな",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『流れに任せて』のヒントLv+1",
+          "rewards_zh": "羁绊+5 顺势而为提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "流れに任せて",
+              "name_zh": "顺势而为",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801146002,
+          "title_jp": "運命共同体な僕ら",
+          "choice_index": 1,
+          "choice_jp": "『運命』が変わった……！？",
+          "branch": "ランダム",
+          "rewards_jp": "パワー+10 賢さ+10 絆+5",
+          "rewards_zh": "力量+10 智力+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311001,
+          "title_jp": "淑女、粛々と読書中",
+          "choice_index": 0,
+          "choice_jp": "無理はしないようにな",
+          "branch": "連続1",
+          "rewards_jp": "体力+20 やる気+1 スピード+5 絆+10",
+          "rewards_zh": "体力+20 干劲+1 速度+5 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311001,
+          "title_jp": "淑女、粛々と読書中",
+          "choice_index": 1,
+          "choice_jp": "まさか、図鑑とかも全部読むのか？",
+          "branch": "連続1",
+          "rewards_jp": "やる気+1 スキルPt+25 絆+10",
+          "rewards_zh": "干劲+1 技能Pt+25 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311002,
+          "title_jp": "運命の暴走散歩道",
+          "choice_index": 0,
+          "choice_jp": "……まあ、大丈夫か",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 スキルPt+25 絆+5 『気持ちを乗せて』のヒントLv+1",
+          "rewards_zh": "干劲+1 技能Pt+25 羁绊+5 乘着心意提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "気持ちを乗せて",
+              "name_zh": "乘着心意",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311002,
+          "title_jp": "運命の暴走散歩道",
+          "choice_index": 1,
+          "choice_jp": "その組み合わせはちょっと難しいんじゃ……",
+          "branch": "連続2",
+          "rewards_jp": "体力+15 やる気+1 全能力+6 絆+5",
+          "rewards_zh": "体力+15 干劲+1 全能力+6 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311003,
+          "title_jp": "『運命』のライバル",
+          "choice_index": 0,
+          "choice_jp": "いい走りだったな",
+          "branch": "連続3",
+          "rewards_jp": "体力+15 やる気+1 絆+5 『清麗高雅』のヒントLv+2 『華麗な踏み込み』のヒントLv+5 『素質の証明』のヒントLv+2",
+          "rewards_zh": "体力+15 干劲+1 羁绊+5 清丽高雅提示Lv+2 华丽踏步提示Lv+5 素质证明提示Lv+2",
+          "hint_skills": [
+            {
+              "name_jp": "清麗高雅",
+              "name_zh": "清丽高雅",
+              "hint_lv": 2,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "華麗な踏み込み",
+              "name_zh": "华丽踏步",
+              "hint_lv": 5,
+              "kind": "small"
+            },
+            {
+              "name_jp": "素質の証明",
+              "name_zh": "素质证明",
+              "hint_lv": 2,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311003,
+          "title_jp": "『運命』のライバル",
+          "choice_index": 0,
+          "choice_jp": "いい走りだったな",
+          "branch": "連続3（Wikiru第二行・無ラベル）",
+          "rewards_jp": "体力+10 やる気+1 絆+5 『清麗高雅』のヒントLv+1 『華麗な踏み込み』のヒントLv+1 『素質の証明』のヒントLv+1",
+          "rewards_zh": "体力+10 干劲+1 羁绊+5 清丽高雅提示Lv+1 华丽踏步提示Lv+1 素质证明提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "清麗高雅",
+              "name_zh": "清丽高雅",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "華麗な踏み込み",
+              "name_zh": "华丽踏步",
+              "hint_lv": 1,
+              "kind": "small"
+            },
+            {
+              "name_jp": "素質の証明",
+              "name_zh": "素质证明",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830311003,
+          "title_jp": "『運命』のライバル",
+          "choice_index": 1,
+          "choice_jp": "いいライバルがいるな",
+          "branch": "連続3",
+          "rewards_jp": "体力+15 やる気+1 スタミナ+15 スキルPt+10 絆+5 『純真無垢』のヒントLv+2 『素質の証明』のヒントLv+2",
+          "rewards_zh": "体力+15 干劲+1 耐力+15 技能Pt+10 羁绊+5 纯真无垢提示Lv+2 素质证明提示Lv+2",
+          "hint_skills": [
+            {
+              "name_jp": "純真無垢",
+              "name_zh": "纯真无垢",
+              "hint_lv": 2,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "素質の証明",
+              "name_zh": "素质证明",
+              "hint_lv": 2,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311003,
+          "title_jp": "『運命』のライバル",
+          "choice_index": 1,
+          "choice_jp": "いいライバルがいるな",
+          "branch": "連続3（Wikiru第二行・無ラベル）",
+          "rewards_jp": "体力+10 やる気+1 絆+5 『純真無垢』のヒントLv+1 『素質の証明』のヒントLv+1",
+          "rewards_zh": "体力+10 干劲+1 羁绊+5 纯真无垢提示Lv+1 素质证明提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "純真無垢",
+              "name_zh": "纯真无垢",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "素質の証明",
+              "name_zh": "素质证明",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830311003,
+          "title_jp": "『運命』のライバル",
+          "choice_index": 2,
+          "choice_jp": "本の読破、本当に効果あるのかもな",
+          "branch": "連続3",
+          "rewards_jp": "体力+15 やる気+1 絆+5 『ショーダウン』のヒントLv+2 『勇気の一歩』のヒントLv+5 『素質の証明』のヒントLv+2",
+          "rewards_zh": "体力+15 干劲+1 羁绊+5 对决提示Lv+2 勇气一步提示Lv+5 素质证明提示Lv+2",
+          "hint_skills": [
+            {
+              "name_jp": "ショーダウン",
+              "name_zh": "对决",
+              "hint_lv": 2,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "勇気の一歩",
+              "name_zh": "勇气一步",
+              "hint_lv": 5,
+              "kind": "small"
+            },
+            {
+              "name_jp": "素質の証明",
+              "name_zh": "素质证明",
+              "hint_lv": 2,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830311003,
+          "title_jp": "『運命』のライバル",
+          "choice_index": 2,
+          "choice_jp": "本の読破、本当に効果あるのかもな",
+          "branch": "連続3（Wikiru第二行・無ラベル）",
+          "rewards_jp": "体力+10 やる気+1 絆+5 『ショーダウン』のヒントLv+1 『勇気の一歩』のヒントLv+1 『素質の証明』のヒントLv+1",
+          "rewards_zh": "体力+10 干劲+1 羁绊+5 对决提示Lv+1 勇气一步提示Lv+1 素质证明提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "ショーダウン",
+              "name_zh": "对决",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "勇気の一歩",
+              "name_zh": "勇气一步",
+              "hint_lv": 1,
+              "kind": "small"
+            },
+            {
+              "name_jp": "素質の証明",
+              "name_zh": "素质证明",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BBAs%20if%20Guided%EF%BC%BD%E3%82%A8%E3%83%95%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2",
+          "confidence": "conflict"
+        }
+      ]
+    },
+    {
+      "card_id": 30310,
+      "card_jp": "[ガブッと、笑顔に]レッドディザイア",
+      "chara_id": 1136,
+      "events": [
+        {
+          "story_id": 801136001,
+          "title_jp": "聖なる浄化の力を以て",
+          "choice_index": 0,
+          "choice_jp": "いや、なんというか……すごい力だった",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+10 賢さ+10 絆+5",
+          "rewards_zh": "速度+10 智力+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801136001,
+          "title_jp": "聖なる浄化の力を以て",
+          "choice_index": 1,
+          "choice_jp": "だいぶ浄化されたみたいだよ",
+          "branch": "ランダム",
+          "rewards_jp": "パワー+20 絆+5",
+          "rewards_zh": "力量+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801136002,
+          "title_jp": "滅する破邪の力を以て",
+          "choice_index": 0,
+          "choice_jp": "帰ったら、しっかり体を温めてね",
+          "branch": "ランダム",
+          "rewards_jp": "スキルPt+15 絆+5",
+          "rewards_zh": "技能Pt+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801136002,
+          "title_jp": "滅する破邪の力を以て",
+          "choice_index": 1,
+          "choice_jp": "帰るまでの道のりが今日の試練ってことで",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『静かな熱』のヒントLv+1",
+          "rewards_zh": "羁绊+5 静静的热意提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "静かな熱",
+              "name_zh": "静静的热意",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830310001,
+          "title_jp": "いつもの歓迎会",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1",
+          "rewards_jp": "賢さ+15 絆+5",
+          "rewards_zh": "智力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830310002,
+          "title_jp": "いつものみんなと",
+          "choice_index": 0,
+          "choice_jp": "何かいいことがあったのか？",
+          "branch": "連続2",
+          "rewards_jp": "賢さ+15 絆+5",
+          "rewards_zh": "智力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830310002,
+          "title_jp": "いつものみんなと",
+          "choice_index": 1,
+          "choice_jp": "今日はみんなで遊びに来てたのか？",
+          "branch": "連続2",
+          "rewards_jp": "体力+10 やる気+1 絆+5",
+          "rewards_zh": "体力+10 干劲+1 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830310003,
+          "title_jp": "そして、いつもへ",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "賢さ+15 絆+5 『高揚感』のヒントLv+1",
+          "rewards_zh": "智力+15 羁绊+5 高扬感提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "高揚感",
+              "name_zh": "高扬感",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E3%82%AC%E3%83%96%E3%83%83%E3%81%A8%E3%80%81%E7%AC%91%E9%A1%94%E3%81%AB%EF%BC%BD%E3%83%AC%E3%83%83%E3%83%89%E3%83%87%E3%82%A3%E3%82%B6%E3%82%A4%E3%82%A2",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30309,
+      "card_jp": "[天才的ガチエモSUMMER!!]フサイチパンドラ",
+      "chara_id": 1113,
+      "events": [
+        {
+          "story_id": 801113001,
+          "title_jp": "能ある鷹はゆるふわです♡",
+          "choice_index": 0,
+          "choice_jp": "しっかり準備して挑もう！",
+          "branch": "ランダム",
+          "rewards_jp": "体力+15 絆+5",
+          "rewards_zh": "体力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801113001,
+          "title_jp": "能ある鷹はゆるふわです♡",
+          "choice_index": 1,
+          "choice_jp": "一夜漬けしてみよう",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+10 スキルPt+10 絆+5",
+          "rewards_zh": "速度+10 技能Pt+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801113002,
+          "title_jp": "この世はテイク＆テイクじゃね？",
+          "choice_index": 0,
+          "choice_jp": "その手には……乗らない！",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『切り替え上手』のヒントLv+1",
+          "rewards_zh": "羁绊+5 切换自如提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "切り替え上手",
+              "name_zh": "切换自如",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801113002,
+          "title_jp": "この世はテイク＆テイクじゃね？",
+          "choice_index": 1,
+          "choice_jp": "ゲットしてあげようかな……",
+          "branch": "ランダム",
+          "rewards_jp": "賢さ+20 絆+5",
+          "rewards_zh": "智力+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830309001,
+          "title_jp": "アイペース、マイペース♪",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1",
+          "rewards_jp": "体力+10 賢さ+5 絆+5",
+          "rewards_zh": "体力+10 智力+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830309001,
+          "title_jp": "アイペース、マイペース♪",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1（Wikiru第二行・無ラベル）",
+          "rewards_jp": "体力+5 絆+5",
+          "rewards_zh": "体力+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830309002,
+          "title_jp": "カラダおもおも、ぴえん丸",
+          "choice_index": 0,
+          "choice_jp": "体調でも崩してたの？",
+          "branch": "連続2",
+          "rewards_jp": "体力+15 絆+5",
+          "rewards_zh": "体力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830309002,
+          "title_jp": "カラダおもおも、ぴえん丸",
+          "choice_index": 1,
+          "choice_jp": "みんなで旅行に行くの？",
+          "branch": "連続2",
+          "rewards_jp": "賢さ+15 絆+5",
+          "rewards_zh": "智力+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830309003,
+          "title_jp": "街は輝く夢を見る",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "体力+10 賢さ+5 絆+5 『決意の直滑降』のヒントLv+1",
+          "rewards_zh": "体力+10 智力+5 羁绊+5 决意直滑降提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "決意の直滑降",
+              "name_zh": "决意直滑降",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E5%A4%A9%E6%89%8D%E7%9A%84%E3%82%AC%E3%83%81%E3%82%A8%E3%83%A2SUMMER%21%21%EF%BC%BD%E3%83%95%E3%82%B5%E3%82%A4%E3%83%81%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30308,
+      "card_jp": "[夏空チルタイム]アーモンドアイ",
+      "chara_id": 1129,
+      "events": [
+        {
+          "story_id": 801129001,
+          "title_jp": "アーモンドアイは逸らさない",
+          "choice_index": 0,
+          "choice_jp": "勉強でも、適度な休憩は大事にな",
+          "branch": "ランダム",
+          "rewards_jp": "体力+30 絆+5",
+          "rewards_zh": "体力+30 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801129001,
+          "title_jp": "アーモンドアイは逸らさない",
+          "choice_index": 1,
+          "choice_jp": "俺も負けずに勉強しないとな",
+          "branch": "ランダム",
+          "rewards_jp": "スキルPt+40 絆+5",
+          "rewards_zh": "技能Pt+40 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801129002,
+          "title_jp": "アーモンドアイは見逃さない",
+          "choice_index": 0,
+          "choice_jp": "そのメンタル、見習いたいな",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『品行方正』のヒントLv+1",
+          "rewards_zh": "羁绊+5 品行方正提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "品行方正",
+              "name_zh": "品行方正",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801129002,
+          "title_jp": "アーモンドアイは見逃さない",
+          "choice_index": 1,
+          "choice_jp": "隙のなさが君の速さの秘訣なのかな",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+20 絆+5",
+          "rewards_zh": "速度+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830308001,
+          "title_jp": "衝動のイントロダクション",
+          "choice_index": 0,
+          "choice_jp": "バンド、めいっぱい楽しんでね",
+          "branch": "連続1",
+          "rewards_jp": "体力+15 やる気+1 根性+10 絆+5",
+          "rewards_zh": "体力+15 干劲+1 根性+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830308001,
+          "title_jp": "衝動のイントロダクション",
+          "choice_index": 1,
+          "choice_jp": "みんなと練習はしないのか？",
+          "branch": "連続1",
+          "rewards_jp": "体力+20 根性+5 絆+10",
+          "rewards_zh": "体力+20 根性+5 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830308002,
+          "title_jp": "そよ風と烈風のセッション",
+          "choice_index": 0,
+          "choice_jp": "ああ。とても心地いい演奏だった……！",
+          "branch": "連続2",
+          "rewards_jp": "体力+10 根性+10 スキルPt+10 絆+5",
+          "rewards_zh": "体力+10 根性+10 技能Pt+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830308002,
+          "title_jp": "そよ風と烈風のセッション",
+          "choice_index": 1,
+          "choice_jp": "後半の盛り上がり、すごかったな！",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 根性+10 絆+5 『切り替え上手』のヒントLv+1",
+          "rewards_zh": "干劲+1 根性+10 羁绊+5 切换自如提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "切り替え上手",
+              "name_zh": "切换自如",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830308003,
+          "title_jp": "鳴り響け！エモーション",
+          "choice_index": 0,
+          "choice_jp": "山盛りのアイス",
+          "branch": "連続3",
+          "rewards_jp": "体力+5 根性+15 絆+5 『唯一無二』のヒントLv+1 『一石二鳥』のヒントLv+1",
+          "rewards_zh": "体力+5 根性+15 羁绊+5 唯一无二提示Lv+1 一石二鸟提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "唯一無二",
+              "name_zh": "唯一无二",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "一石二鳥",
+              "name_zh": "一石二鸟",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830308003,
+          "title_jp": "鳴り響け！エモーション",
+          "choice_index": 1,
+          "choice_jp": "キンキンに冷えたタオルハンカチ",
+          "branch": "連続3",
+          "rewards_jp": "体力+5 根性+5 スキルPt+10 絆+5 『左回りの鬼』のヒントLv+1 『唯一無二』のヒントLv+1",
+          "rewards_zh": "体力+5 根性+5 技能Pt+10 羁绊+5 左回之鬼提示Lv+1 唯一无二提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "左回りの鬼",
+              "name_zh": "左回之鬼",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "唯一無二",
+              "name_zh": "唯一无二",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%A4%8F%E7%A9%BA%E3%83%81%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%EF%BC%BD%E3%82%A2%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30307,
+      "card_jp": "[巻頭カラーの夏]キセキ",
+      "chara_id": 1137,
+      "events": [
+        {
+          "story_id": 801137001,
+          "title_jp": "◆アイディアは止まらず……",
+          "choice_index": 0,
+          "choice_jp": "熱血漫画道、って感じだな",
+          "branch": "ランダム",
+          "rewards_jp": "スキルPt+20 絆+5",
+          "rewards_zh": "技能Pt+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801137001,
+          "title_jp": "◆アイディアは止まらず……",
+          "choice_index": 1,
+          "choice_jp": "新作を楽しみにしてる",
+          "branch": "ランダム",
+          "rewards_jp": "パワー+10 根性+10 絆+5",
+          "rewards_zh": "力量+10 根性+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801137002,
+          "title_jp": "◆努力の末、掴んだ勝利！",
+          "choice_index": 0,
+          "choice_jp": "雨の中でも輝いている走りだった",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『道悪○』のヒントLv+1",
+          "rewards_zh": "羁绊+5 恶劣场地○提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "道悪○",
+              "name_zh": "恶劣场地○",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801137002,
+          "title_jp": "◆努力の末、掴んだ勝利！",
+          "choice_index": 1,
+          "choice_jp": "差し切りの速さに、努力が表れていた！",
+          "branch": "ランダム",
+          "rewards_jp": "スピード+15 絆+5",
+          "rewards_zh": "速度+15 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830307001,
+          "title_jp": "挑戦！不敗のヌシ",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1",
+          "rewards_jp": "やる気+1 スタミナ+20 絆+10",
+          "rewards_zh": "干劲+1 耐力+20 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830307002,
+          "title_jp": "これがあたしの漫画道",
+          "choice_index": 0,
+          "choice_jp": "君らしい面白い漫画を待ってるよ",
+          "branch": "連続2",
+          "rewards_jp": "体力+10 スタミナ+20 絆+5",
+          "rewards_zh": "体力+10 耐力+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830307002,
+          "title_jp": "これがあたしの漫画道",
+          "choice_index": 1,
+          "choice_jp": "なら……次はこのマスターTが相手になろう",
+          "branch": "連続2",
+          "rewards_jp": "体力+10 スキルPt+5 絆+5 『覚悟を決めて』のヒントLv+1",
+          "rewards_zh": "体力+10 技能Pt+5 羁绊+5 下定决心提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "覚悟を決めて",
+              "name_zh": "下定决心",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830307003,
+          "title_jp": "炎のコンテスト",
+          "choice_index": 0,
+          "choice_jp": "確かに、君は面白い『主人公』だよ",
+          "branch": "連続3",
+          "rewards_jp": "スタミナ+20 絆+5 『万里一空』のヒントLv+2 『レースメイカー』のヒントLv+1",
+          "rewards_zh": "耐力+20 羁绊+5 万里一空提示Lv+2 比赛主导者提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "万里一空",
+              "name_zh": "万里一空",
+              "hint_lv": 2,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "レースメイカー",
+              "name_zh": "比赛主导者",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830307003,
+          "title_jp": "炎のコンテスト",
+          "choice_index": 1,
+          "choice_jp": "トレセン学園での日常は退屈しないな……",
+          "branch": "連続3",
+          "rewards_jp": "スタミナ+10 スキルPt+10 絆+5 『ブチ☆アゲ↑バイブス』のヒントLv+2 『レースメイカー』のヒントLv+1",
+          "rewards_zh": "耐力+10 技能Pt+10 羁绊+5 燃爆☆气氛↑提示Lv+2 比赛主导者提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "ブチ☆アゲ↑バイブス",
+              "name_zh": "燃爆☆气氛↑",
+              "hint_lv": 2,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "レースメイカー",
+              "name_zh": "比赛主导者",
+              "hint_lv": 1,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/?%EF%BC%BB%E5%B7%BB%E9%A0%AD%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%8F%EF%BC%BD%E3%82%AD%E3%82%BB%E3%82%AD",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30306,
+      "card_jp": "[両手いっぱい、小倉愛]ナイスネイチャ",
+      "chara_id": 1060,
+      "events": [
+        {
+          "story_id": 801060001,
+          "title_jp": "（ニャンとも）ガラじゃない",
+          "choice_index": 0,
+          "choice_jp": "癒されることも大事だと伝える",
+          "branch": "ランダム",
+          "rewards_jp": "体力+20 絆+5",
+          "rewards_zh": "体力+20 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801060001,
+          "title_jp": "（ニャンとも）ガラじゃない",
+          "choice_index": 1,
+          "choice_jp": "クレバーに入店する方法を伝える",
+          "branch": "ランダム",
+          "rewards_jp": "体力+10 賢さ+5 絆+5",
+          "rewards_zh": "体力+10 智力+5 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801060002,
+          "title_jp": "（美味しい）おせっかい",
+          "choice_index": 0,
+          "choice_jp": "大根おろしで食べるペースアップ！",
+          "branch": "ランダム",
+          "rewards_jp": "絆+5 『ペースアップ』のヒントLv+1",
+          "rewards_zh": "羁绊+5 提速提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "ペースアップ",
+              "name_zh": "提速",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 801060002,
+          "title_jp": "（美味しい）おせっかい",
+          "choice_index": 1,
+          "choice_jp": "寮で天ぷら祭りだ！",
+          "branch": "ランダム",
+          "rewards_jp": "体力の最大値+4 やる気+1 絆+5",
+          "rewards_zh": "体力上限+4 干劲+1 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830306001,
+          "title_jp": "【C】カルチャーギャップ",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1",
+          "rewards_jp": "体力+10 賢さ+15 絆+15",
+          "rewards_zh": "体力+10 智力+15 羁绊+15",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830306001,
+          "title_jp": "【C】カルチャーギャップ",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続1（Wikiru第二行・無ラベル）",
+          "rewards_jp": "体力+5 賢さ+5 絆+10",
+          "rewards_zh": "体力+5 智力+5 羁绊+10",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "conflict"
+        },
+        {
+          "story_id": 830306002,
+          "title_jp": "【C+】こだわりリレイション",
+          "choice_index": 0,
+          "choice_jp": "熱い闘志を感じるバンブーメモリー",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 賢さ+10 絆+5 『静かな熱』のヒントLv+1",
+          "rewards_zh": "干劲+1 智力+10 羁绊+5 静静的热意提示Lv+1",
+          "hint_skills": [
+            {
+              "name_jp": "静かな熱",
+              "name_zh": "静静的热意",
+              "hint_lv": 1,
+              "kind": "small"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830306002,
+          "title_jp": "【C+】こだわりリレイション",
+          "choice_index": 1,
+          "choice_jp": "トリッキーさを感じるダイタクヘリオス",
+          "branch": "連続2",
+          "rewards_jp": "やる気+1 賢さ+15 スキルPt+10 絆+5",
+          "rewards_zh": "干劲+1 智力+15 技能Pt+10 羁绊+5",
+          "hint_skills": [],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        },
+        {
+          "story_id": 830306003,
+          "title_jp": "【??】可変的レアリティ",
+          "choice_index": 0,
+          "choice_jp": "選択肢なし",
+          "branch": "連続3",
+          "rewards_jp": "体力+5 賢さ+10 スキルPt+10 絆+5 『突破口』のヒントLv+1 『秘めた闘魂』のヒントLv+2",
+          "rewards_zh": "体力+5 智力+10 技能Pt+10 羁绊+5 突破口提示Lv+1 隐藏斗魂提示Lv+2",
+          "hint_skills": [
+            {
+              "name_jp": "突破口",
+              "name_zh": "突破口",
+              "hint_lv": 1,
+              "kind": "gold"
+            },
+            {
+              "name_jp": "秘めた闘魂",
+              "name_zh": "隐藏斗魂",
+              "hint_lv": 2,
+              "kind": "gold"
+            }
+          ],
+          "panel_visible": true,
+          "source_name": "Wikiru日服",
+          "source_url": "https://umamusume.wikiru.jp/index.php?%EF%BC%BB%E4%B8%A1%E6%89%8B%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E3%80%81%E5%B0%8F%E5%80%89%E6%84%9B%EF%BC%BD%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "card_id": 30305,
+      "card_jp": "[一杯のノスタルジア]駿川たづな",
+      "chara_id": 9001,
+      "events": [],
+      "missing": [
+        {
+          "story_id": 400006114,
+          "title_jp": "連絡が届いた！",
+          "branch": "ランダム",
+          "note": "Wikiru日服［一杯のノスタルジア］駿川たづな卡页育成イベント表未载此标题（该页随机事件仅『選んだ生き方』、连续1为『深夜のファミレス、あとラーメン』，与清单chain=[]/random_chara前2不一致）；清单此标题为剧本通用事件，Wikiru站内仅查到更新履歴提及，未查到选项/奖励，不编造。"
+        },
+        {
+          "story_id": 400006115,
+          "title_jp": "労いのエール",
+          "branch": "ランダム",
+          "note": "同上，Wikiru卡页未载、站内仅更新履歴提及，未查到选项/奖励，不编造。"
+        }
+      ]
+    }
+  ]
+}
